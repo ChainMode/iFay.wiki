@@ -1,3 +1,4 @@
 
-<img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/733350a2-1f99-47d1-a619-15705c3090e0" />
+<img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
+
 
