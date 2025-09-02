@@ -38,6 +38,8 @@ According to the definition of iFay, iFay can simply be considered as consisting
 
 <img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
 
+---
+
 ### Cloning the human host
 
 In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
@@ -53,4 +55,19 @@ In order for iFay to proactively provide services, and ensure these services clo
   - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
   - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
 
+---
 
+### Enhancing iFay's Capabilities
+
+You can simply think of iFay as a digital being with autonomous consciousness. Except that it's more powerful than its host. This power includes four aspects: Thought, Skill, Hardware, and Authority:
+
+- ***Faying Thought:*** Making iFay more intelligent by supplementing knowledge, information sources, and reasoning abilities.
+- ***Faying Skill***: Making iFay capable of almost anything by adding external technical functions.
+- ***Faying Hardware***: Enhancing control over the physical world by connecting iFay to various hardware devices.
+- ***Faying Authority***: Supplementing permissions to allow iFay to access and use systems that the host has no authority to use.
+
+---
+
+### Identifying iFay
+
+iFay Identity is not a simple ID string like a phone number or user ID. In fact, a simple string does not serve the purpose of identifying one's identity. Just as you cannot tell a person's job responsibilities from their phone number. iFay Identity is a vector mapped from the iFay Profile. When being identified and invoked, iFay can deeply understand the iFay at first glance, while ensuring sensitive private information is not directly exposed to the outside world.
