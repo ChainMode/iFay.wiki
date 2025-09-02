@@ -31,13 +31,13 @@ iFay differs from the definition of Agent:
 
 In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
 
-- ***Host Character***: This is a descriptive file (character.host) used to store the human host's personality. You can think of this as a static description of the host's portrait at this moment in time. The scope of personality described here is continuously expanding. New attributes and parameters will be added with iFay version upgrades.
-- ***Host Data***: This is a standard data schema used to store user log data. This behavioral log stores large amounts of dynamic data, including:
+- ***[Host Character](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-character)***: This is a descriptive file (character.host) used to store the human host's personality. You can think of this as a static description of the host's portrait at this moment in time. The scope of personality described here is continuously expanding. New attributes and parameters will be added with iFay version upgrades.
+- ***[Host Data](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-data)***: This is a standard data schema used to store user log data. This behavioral log stores large amounts of dynamic data, including:
   - Media files (sensual): such as photos, audio, videos.
   - Physical detection data (physical): such as sleep time, exercise amount, step count, movement trajectory, etc..
   - Network behavior (virtual): such as browsing history, purchase records, friend interactions.
   - Creation history (cognitive): such as notes, documents.
-- ***Host Authority***: Used to host the authorization information of natural persons, mainly including three types of authorization:
+- ***[Host Authority](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-authority)***: Used to host the authorization information of natural persons, mainly including three types of authorization:
   - Account credentials: such as login usernames and passwords, payment passwords, PIN codes, etc..
   - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
   - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
