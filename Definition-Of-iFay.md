@@ -1,3 +1,5 @@
+**iFay, Intellect Fay. A digital avatar that can operate autonomously.**
+
 Our mission is to establish a shared standard for creating AI avatars. Every avatar must meet the following requirements:
 
 1. Replicate the personality of its human host
