@@ -1,6 +1,6 @@
 **iFay, Intellect Fay. A digital avatar that can operate autonomously.**
 
-### Our mission
+# Our mission
 is to establish a shared standard for creating AI avatars. Every avatar must meet the following requirements:
 
 1. Replicate the personality of its human host
@@ -11,7 +11,7 @@ is to establish a shared standard for creating AI avatars. Every avatar must mee
 
 ---
 
-### Host Dependency
+# Host Dependency
 iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.
 
 iFay does not operate independently of natural persons. Later we will introduce the definition of coFay(Common Fay). coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.
@@ -20,14 +20,14 @@ It is particularly emphasized that the difference between iFay and coFay must be
 
 ---
 
-### Differences from Agent
+# Differences from Agent
 iFay differs from the definition of Agent:
 - ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
 - ***iFay***: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
 
 ---
 
-### Composition of iFay
+# Composition of iFay
 
 According to the definition of iFay, iFay can simply be considered as consisting of a descriptive file (iFay Profile) and dynamic identifier (iFay Identity).
 
@@ -40,7 +40,7 @@ According to the definition of iFay, iFay can simply be considered as consisting
 
 ---
 
-### Cloning the human host
+# Cloning the human host
 
 In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
 
@@ -57,7 +57,7 @@ In order for iFay to proactively provide services, and ensure these services clo
 
 ---
 
-### Enhancing iFay's Capabilities
+# Enhancing iFay's Capabilities
 
 You can simply think of iFay as a digital being with autonomous consciousness. Except that it's more powerful than its host. This power includes four aspects: Thought, Skill, Hardware, and Authority:
 
@@ -68,6 +68,6 @@ You can simply think of iFay as a digital being with autonomous consciousness. E
 
 ---
 
-### Identifying iFay
+# Identifying iFay
 
 iFay Identity is not a simple ID string like a phone number or user ID. In fact, a simple string does not serve the purpose of identifying one's identity. Just as you cannot tell a person's job responsibilities from their phone number. iFay Identity is a vector mapped from the iFay Profile. When being identified and invoked, iFay can deeply understand the iFay at first glance, while ensuring sensitive private information is not directly exposed to the outside world.
