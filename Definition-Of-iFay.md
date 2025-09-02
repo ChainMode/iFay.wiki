@@ -14,6 +14,10 @@ is to establish a shared standard for creating AI avatars. Every avatar must mee
 ### Host Dependency
 iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.
 
+iFay does not operate independently of natural persons. Later we will introduce the definition of coFay(Common Fay). coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.
+
+It is particularly emphasized that the difference between iFay and coFay must be distinguished.
+
 ---
 
 ### Differences from Agent
@@ -22,6 +26,21 @@ iFay differs from the definition of Agent:
 - iFay: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
 
 ---
+
+### Cloning the human host
+
+In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
+
+- Host Character: This is a descriptive file (character.host) used to store the human host's personality. You can think of this as a static description of the host's portrait at this moment in time. The scope of personality described here is continuously expanding. New attributes and parameters will be added with iFay version upgrades.
+- Host Data: This is a standard data schema used to store user log data. This behavioral log stores large amounts of dynamic data, including:
+  - Media files (sensual): such as photos, audio, videos.
+  - Physical detection data (physical): such as sleep time, exercise amount, step count, movement trajectory, etc..
+  - Network behavior (virtual): such as browsing history, purchase records, friend interactions.
+  - Creation history (cognitive): such as notes, documents.
+- Host Authority: Used to host the authorization information of natural persons, mainly including three types of authorization:
+  - Account credentials: such as login usernames and passwords, payment passwords, PIN codes, etc..
+  - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
+  - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
 
 <img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
 
