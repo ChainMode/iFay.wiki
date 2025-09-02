@@ -27,6 +27,17 @@ iFay differs from the definition of Agent:
 
 ---
 
+### Composition of iFay
+
+According to the definition of iFay, iFay can simply be considered as consisting of a descriptive file (iFay Profile) and dynamic identifier (iFay Identity).
+
+- ***iFay Profile***: Used to depict the characteristics of iFay, where the host plus the fayed capabilities merge to form a complete portrait of the digital avatar:
+    - ***Host clone***: Infuses the host's will into iFay.
+    - ***Faying Capability***: Enhances iFay's abilities.
+- ***iFay Identity***: Used to allow other humans and AI avatars to identify and recognize the identity and profile, such as whose iFay this is and what it can do.
+
+<img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
+
 ### Cloning the human host
 
 In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
@@ -41,7 +52,5 @@ In order for iFay to proactively provide services, and ensure these services clo
   - Account credentials: such as login usernames and passwords, payment passwords, PIN codes, etc..
   - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
   - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
-
-<img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
 
 
