@@ -21,7 +21,8 @@
 
 
 # Faying Hardware
-<img width="100%"  alt="Control-Hardware" src="https://github.com/user-attachments/assets/7b9bd175-fa88-485f-bc20-ab1bf4cd60eb" />
+<img width="100%" alt="Control-Hardware" src="https://github.com/user-attachments/assets/11b0083c-3404-427e-ae5d-a60d129b16aa" />
+
 
 ## Device
 # Storage
