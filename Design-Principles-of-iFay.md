@@ -5,7 +5,11 @@
 iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition with AI computing power to deliver proactive prediction services. Instead of requiring users to manually operate external applications, APIs, MCPs, or hardware, iFay takes over execution. 
 
 1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
+Here, the definition of iFay and an overview of its structure are provided. We have briefly analyzed the differences between iFay and the current concept of Agent, as well as the principles behind its operational characteristics.
+
 2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+It explains the entire process of actually using iFay from scratch. It lists typical examples of how using iFay changes daily life and system call relationships.
+
     1. [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     2. [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
     3. [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
@@ -15,11 +19,15 @@ iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition 
     4. [iFay's Social Functions](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#ifays-social-functions)
     5. [Security](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#security)
     6. [Shaping the AI Industrial Ecosystem](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#shaping-the-ai-industrial-ecosystem)
+
 3. [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
+
     1. [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
     2. [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
     3. [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
+
 4. [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
+
     1. [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
     2. [Ego Model](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ego-model)
     3. [Faying Thought](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#faying-thought)
@@ -42,4 +50,5 @@ iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition 
         1. [SSO](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#sso)
         2. [OAuth](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#oauth)
         3. [Fingerprint](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#fingerprint)
+
 5. Cases
