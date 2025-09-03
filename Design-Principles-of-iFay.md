@@ -4,10 +4,10 @@
 
 iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition with AI computing power to deliver proactive prediction services. Instead of requiring users to manually operate external applications, APIs, MCPs, or hardware, iFay takes over execution. 
 
-1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
+1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition) <br>
 Here, the definition of iFay and an overview of its structure are provided. We have briefly analyzed the differences between iFay and the current concept of Agent, as well as the principles behind its operational characteristics.
 
-2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios) <br>
 It explains the entire process of actually using iFay from scratch. It lists typical examples of how using iFay changes daily life and system call relationships.
 
     1. [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
