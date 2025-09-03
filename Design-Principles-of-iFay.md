@@ -4,10 +4,10 @@
 
 iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition with AI computing power to deliver proactive prediction services. Instead of requiring users to manually operate external applications, APIs, MCPs, or hardware, iFay takes over execution. 
 
-1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition) <br>
+# 1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition) <br>
 Here, the definition of iFay and an overview of its structure are provided. We have briefly analyzed the differences between iFay and the current concept of Agent, as well as the principles behind its operational characteristics.
 
-2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios) <br>
+# 2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios) <br>
 It explains the entire process of actually using iFay from scratch. It lists typical examples of how using iFay changes daily life and system call relationships.
 
     1. [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
@@ -20,14 +20,14 @@ It explains the entire process of actually using iFay from scratch. It lists typ
     5. [Security](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#security)
     6. [Shaping the AI Industrial Ecosystem](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#shaping-the-ai-industrial-ecosystem)
 
-3. [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay) <br>
+# 3. [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay) <br>
 Due to the original design intention of iFay, it is determined to be affiliated with a specific natural person. Therefore, this section explains how to inject the characteristics of its human host into iFay.
 
     1. [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
     2. [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
     3. [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
 
-4. [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile) <br>
+# 4. [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile) <br>
 iFay is designed as a super AI entity that is attached to and surpasses human characteristics. To depict the portrait of iFay, a semantically interpretable attribute table is required. This attribute table will be used for identification by humans and systems, as well as for one iFay to recognize another iFay. This attribute table is the iFay Profile.
 
     1. [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
@@ -53,4 +53,5 @@ iFay is designed as a super AI entity that is attached to and surpasses human ch
         2. [OAuth](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#oauth)
         3. [Fingerprint](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#fingerprint)
 
-5. Cases
+# 5. Cases <br>
+We will provide a series of cases to demonstrate how iFay is created and how systems interface with iFay.
