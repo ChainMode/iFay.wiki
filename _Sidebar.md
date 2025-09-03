@@ -3,8 +3,8 @@
 
 iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition with AI computing power to deliver proactive prediction services. Instead of requiring users to manually operate external applications, APIs, MCPs, or hardware, iFay takes over execution. 
 
-[Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
-[iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+- [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
+- [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
     - [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
@@ -14,11 +14,11 @@ iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition 
     - [iFay's Social Functions](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#ifays-social-functions)
     - [Security](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#security)
     - [Shaping the AI Industrial Ecosystem](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#shaping-the-ai-industrial-ecosystem)
-[Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
+- [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
     - [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
     - [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
     - [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
-[iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
+- [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
     - [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
     - [Ego Model](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ego-model)
     - [Faying Thought](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#faying-thought)
