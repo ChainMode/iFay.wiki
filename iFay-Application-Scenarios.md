@@ -4,7 +4,7 @@ According to the definition, it needs to be emphasized again that iFay's persona
 
 We recommend quickly initializing iFay through the following methods:
 
-- ***Authorize host’s dat***a: including photos, application data, communication records, etc. This data is stored in the Host Data database in a standard format after a series of processing. This data can only be directly accessed by iFay. This helps iFay maintain long-term synchronization with the host. (We welcome operating system and hardware manufacturers to work together to develop a standard similar to an interpreter, allowing iFay to acquire data under system supervision)
+- ***Authorize host’s dat***a: including photos, application data, communication records, etc. This data is stored in the Host Data database in a standard format after a series of processing. This data can only be directly accessed by iFay. This helps iFay maintain long-term synchronization with the host. (We welcome operating system and hardware manufacturers to work together to develop a standard similar to an interpreter, allowing iFay to acquire data under system supervision. We will address this issue in another project called [Fayward](https://github.com/ChainModePilot/Fayward).)
 - ***Import files***: These files include photos, documents, notes, chat records, etc. This operation is used to supplement the host's history, ensuring that iFay can possess past memories from before authorization.
 - ***Host narration to iFay***: This is very similar to writing a Prompt for an Agent. It can be in the form of a conversation or a questionnaire. To reduce the operational cost for users, we suggest chatting with iFay about your past experiences, just like chatting with a close friend.
 
