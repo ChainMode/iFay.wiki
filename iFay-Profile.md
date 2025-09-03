@@ -25,7 +25,7 @@
 
 
 ## Device
-# Storage
+## Storage
 ## Computing
 
 
