@@ -41,4 +41,4 @@ iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition 
         - [SSO](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#sso)
         - [OAuth](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#oauth)
         - [Fingerprint](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#fingerprint)
-Cases
+- Cases
