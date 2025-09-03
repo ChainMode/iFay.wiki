@@ -20,13 +20,15 @@ It explains the entire process of actually using iFay from scratch. It lists typ
     5. [Security](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#security)
     6. [Shaping the AI Industrial Ecosystem](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#shaping-the-ai-industrial-ecosystem)
 
-3. [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
+3. [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay) <br>
+Due to the original design intention of iFay, it is determined to be affiliated with a specific natural person. Therefore, this section explains how to inject the characteristics of its human host into iFay.
 
     1. [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
     2. [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
     3. [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
 
-4. [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
+4. [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile) <br>
+iFay is designed as a super AI entity that is attached to and surpasses human characteristics. To depict the portrait of iFay, a semantically interpretable attribute table is required. This attribute table will be used for identification by humans and systems, as well as for one iFay to recognize another iFay. This attribute table is the iFay Profile.
 
     1. [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
     2. [Ego Model](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ego-model)
