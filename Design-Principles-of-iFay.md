@@ -1,4 +1,4 @@
-# Design Principles of iFay
+# Overview
 
 <img width="100%"  alt="iFay Title Banner" src="https://github.com/user-attachments/assets/6e5f7949-44c0-46d6-bc62-38df4566e9e6" />
 
