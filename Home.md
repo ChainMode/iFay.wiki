@@ -7,9 +7,9 @@ iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition 
 
 1. [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
 2. [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
-    1. [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
-    2. [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
-    3. [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
+    2.1 [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
+    2.2 [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
+    2.3 [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
         1. [How to Activate iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#how-to-activate-ifay)
         2. [iFay's Autonomous Consciousness](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#ifays-autonomous-consciousness)
         3. [How to Close iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#how-to-close-ifay)
