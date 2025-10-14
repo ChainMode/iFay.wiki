@@ -37,8 +37,8 @@ According to the definition of iFay, iFay can simply be considered as consisting
     - ***Faying Capability***: Enhances iFay's abilities.
 - ***iFay Identity***: Used to allow other humans and AI avatars to identify and recognize the identity and profile, such as whose iFay this is and what it can do.
 
-<img width="1819" height="988" alt="image" src="https://github.com/user-attachments/assets/bd44d552-9f6d-400f-85d3-6b8b1293a69d" />
 
+![](https://github.com/user-attachments/assets/bd44d552-9f6d-400f-85d3-6b8b1293a69d)
 
 
 ---
