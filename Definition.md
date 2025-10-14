@@ -21,6 +21,7 @@ It is particularly emphasized that the difference between iFay and coFay must be
 ---
 
 # Differences from Agent
+![](https://github.com/user-attachments/assets/abaa7266-6d33-4f9f-9970-3865309fdf07)
 iFay differs from the definition of Agent:
 - ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
 - ***iFay***: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
