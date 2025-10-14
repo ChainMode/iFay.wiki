@@ -1,7 +1,7 @@
 <img width="100%"  alt="iFay Title Banner" src="https://github.com/user-attachments/assets/2cd8f495-58a3-4085-a38b-164d2edfc586" />
 
 
-iFay (Intellect Fay) is a digital co-brain for humans. It fuses human cognition with AI computing power to deliver proactive prediction services. Instead of requiring users to manually operate external applications, APIs, MCPs, or hardware, iFay takes over execution. 
+Fay (Individual Fay) is an AI avatar that integrates the user's human personality and digital capabilities.
 
 - [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
