@@ -1,1 +1,74 @@
-Welcome to the iFay wiki!
+**iFay, Intellect Fay. A digital avatar that can operate autonomously.**
+
+# Our mission
+is to establish a shared standard for creating AI avatars. Every avatar must meet the following requirements:
+
+1. Replicate the personality of its human host
+2. Proactively reason and provide services based on context
+3. Be recognizable by other humans or iFay instances
+4. Interact and collaborate with other humans or iFay instances
+5. Take over and safeguard the human host’s privacy, including long-term memory
+
+---
+
+# Host Dependency
+iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.
+
+iFay does not operate independently of natural persons. Later we will introduce the definition of coFay(Common Fay). coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.
+
+It is particularly emphasized that the difference between iFay and coFay must be distinguished.
+
+---
+
+# Differences from Agent
+![](https://github.com/user-attachments/assets/abaa7266-6d33-4f9f-9970-3865309fdf07)
+iFay differs from the definition of Agent:
+- ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
+- ***iFay***: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
+
+---
+
+# Composition of iFay
+
+According to the definition of iFay, iFay can simply be considered as consisting of a descriptive file (iFay Profile) and dynamic identifier (iFay Identity).
+
+- ***iFay Profile***: Used to depict the characteristics of iFay, where the host plus the fayed capabilities merge to form a complete portrait of the digital avatar:
+    - ***Host clone***: Infuses the host's will into iFay.
+    - ***Faying Capability***: Enhances iFay's abilities.
+- ***iFay Identity***: Used to allow other humans and AI avatars to identify and recognize the identity and profile, such as whose iFay this is and what it can do.
+
+<img width="100%" alt="iFay Architecture" src="https://github.com/user-attachments/assets/290662b4-d260-473b-9bc9-f711cfeb351b" />
+
+---
+
+# Cloning the human host
+
+In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
+
+- ***[Host Character](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-character)***: This is a descriptive file (character.host) used to store the human host's personality. You can think of this as a static description of the host's portrait at this moment in time. The scope of personality described here is continuously expanding. New attributes and parameters will be added with iFay version upgrades.
+- ***[Host Data](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-data)***: This is a standard data schema used to store user log data. This behavioral log stores large amounts of dynamic data, including:
+  - Media files (sensual): such as photos, audio, videos.
+  - Physical detection data (physical): such as sleep time, exercise amount, step count, movement trajectory, etc..
+  - Network behavior (virtual): such as browsing history, purchase records, friend interactions.
+  - Creation history (cognitive): such as notes, documents.
+- ***[Host Authority](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-authority)***: Used to host the authorization information of natural persons, mainly including three types of authorization:
+  - Account credentials: such as login usernames and passwords, payment passwords, PIN codes, etc..
+  - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
+  - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
+
+---
+
+# Enhancing iFay's Capabilities
+
+You can simply think of iFay as a digital being with autonomous consciousness. Except that it's more powerful than its host. This power includes four aspects: Thought, Skill, Hardware, and Authority:
+
+- ***Faying Thought:*** Making iFay more intelligent by supplementing knowledge, information sources, and reasoning abilities.
+- ***Faying Skill***: Making iFay capable of almost anything by adding external technical functions.
+- ***Faying Hardware***: Enhancing control over the physical world by connecting iFay to various hardware devices.
+- ***Faying Authority***: Supplementing permissions to allow iFay to access and use systems that the host has no authority to use.
+
+---
+
+# Identifying iFay
+
+iFay Identity is not a simple ID string like a phone number or user ID. In fact, a simple string does not serve the purpose of identifying one's identity. Just as you cannot tell a person's job responsibilities from their phone number. iFay Identity is a vector mapped from the iFay Profile. When being identified and invoked, iFay can deeply understand the iFay at first glance, while ensuring sensitive private information is not directly exposed to the outside world.
