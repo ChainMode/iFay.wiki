@@ -91,6 +91,26 @@ To make this work, we need to achieve at least 2 things:
 1. Credential Delegation: Human users must be able to securely authorize iFay to use their [credentials](https://github.com/ChainModePilot/iFay/wiki/Definition-and-Concept#clarification-of-general-concepts) (accounts, passwords, certificates, access permissions, contracts, etc.) through a controlled and auditable delegation mechanism.
 2. Interaction with iFay: Primarily through conversational interfaces. However, careful design is required—when tasks involve higher interaction complexity or precision, structured interfaces may be more efficient than pure chat.
 
+<br>
+
+Based on the above ideas, when we release iFay v1.0, it will include the following 5 modules(that is, the orange part in the figure below):
+
+[](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
+
+
+### 1. FayID
+
+
+### 2. Credential Management
+
+
+### 3. First-Person Tracer
+
+
+### 4. Simulated Operation
+
+
+### 5. Ego Model
 
 ---
 
