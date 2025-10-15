@@ -95,7 +95,7 @@ To make this work, we need to achieve at least 2 things:
 
 Based on the above ideas, when we release iFay v1.0, it will include the following 5 modules(that is, the orange part in the figure below):
 
-[](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
+![](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
 
 
 ### 1. FayID
