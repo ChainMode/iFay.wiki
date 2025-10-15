@@ -165,8 +165,8 @@ While AI simulation of UI operations boosts efficiency, visual interfaces remain
 - 😖 _**Information loss**_: Limited views and static elements hinder effective communication.
 - 😤 _**High learning cost**_: Inconsistent interfaces across providers force users to learn multiple interaction patterns.
 - 😣 _**Interface rigidity**_: Once hardware or software designs a UI, it is fixed in the current version. Users must re-learn the interface when using different devices or applications.
-- 😰_**Low information transfer efficiency**_: Intent must be translated into a visual interface before being fed back to the machine through user actions.
-- 🙄_**High development cost**_: Building functional UIs requires cross-disciplinary(e.g., PMs, UI/UE, frontend R&D) coordination.
+- 😰 _**Low information transfer efficiency**_: Intent must be translated into a visual interface before being fed back to the machine through user actions.
+- 🙄 _**High development cost**_: Building functional UIs requires cross-disciplinary(e.g., PMs, UI/UE, frontend R&D) coordination.
 
 ![](https://github.com/user-attachments/assets/6cc18b8e-a497-4ee0-a2f6-745fcd9d6f5d)
 
@@ -177,7 +177,11 @@ In contrast, if terminal devices support a client protocol (as shown above), iFa
 - Direct transmission: No visual rendering required, enabling more efficient data flow.
 - No frontend needed: UI design and development can be minimized or even eliminated.
 
-
+I did set two protocols here that apply to terminals:
+- [Control Authority Protocol( CAP )](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki):It is used to take over the hardware and specific software of the terminal, directly call drivers, local interfaces, and commands, with the purpose of enabling iFay to control the terminal.
+- [Data-Tunnel-Protocol( DTP )](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki): This is a bidirectional transmission protocol:
+  - erminal → iFay: Persistent user data storage and data guardianship.
+  - iFay → Terminal: Data enrichment and personalized processing.
 
 
 
