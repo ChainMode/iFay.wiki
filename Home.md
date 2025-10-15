@@ -110,7 +110,7 @@ Here we address two core issues:
 ### 2. Credential Management
 Here, "Credential" is a generalized concept. For a natural person user, most of the time, the user must hold one or more tickets to have the right to use hardware or software. The following 7 types are collectively referred to as credentials (more types may be added with iterations):
 - Identity（FayID）
-- Account / PWD
+- Account / Password
 - Certificate
 - Authorization
 - Access Token
@@ -165,6 +165,9 @@ While AI simulation of UI operations boosts efficiency, visual interfaces remain
 - Information bottleneck: Limited views and static elements hinder effective communication.
 - Interaction overhead: Frequent context switching reduces task efficiency.
 - High development cost: Building functional UIs requires cross-disciplinary(e.g., PMs, UI/UE, frontend R&D) coordination.
+
+![](https://github.com/user-attachments/assets/6cc18b8e-a497-4ee0-a2f6-745fcd9d6f5d)
+
 
 ---
 
