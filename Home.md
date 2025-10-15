@@ -69,6 +69,12 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 ![](https://github.com/user-attachments/assets/93317edb-04e8-4348-b2c3-c6e4872d69c0)
 
 iFay itself is composed of 6 core components, structured into 4 layers (as shown in the orange part of the above diagram):
+- Social Layer
+- Interaction Layer
+- Cognition Layer
+- Ego Layer
+
+<br>
 
 ## Social Layer
 It’s called the Social Layer because it governs iFay’s relationships with humans, devices, resources, and assets.
