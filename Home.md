@@ -35,7 +35,7 @@ coFay is designed to fulfill a public role, such as police officer, doctor, teac
 Any iFay may seek assistance from other iFays and coFays, with mutual collaboration to accomplish tasks. Communication between Fays eliminates UI-induced information loss, enabling higher efficiency and accuracy.<br>
 
 ### iFay becomes the primary interface of the virtual world
-Humans no longer need to operate hardware and software interfaces to trigger certain functions; they only need to tell iFay the host's motives and expectations. iFay can directly take over the hardware and software to achieve the goal. iFay can even anticipate the host's thoughts without the host explicitly stating them.
+Humans no longer need to operate hardware and software interfaces to trigger certain functions. they only need to tell iFay the host's motives and expectations. iFay can directly take over the hardware and software to achieve the goal. iFay can even anticipate the host's thoughts without the host explicitly stating them.
 
 ---
 
