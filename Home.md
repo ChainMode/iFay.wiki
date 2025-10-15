@@ -103,6 +103,10 @@ This is the unique identifier of an iFay. In fact, both iFay and [coFay](https:/
 
 The purpose of this is to ensure a smooth identity transition when a personal iFay eventually takes on meaningful social roles—much like how some individual YouTubers evolve to play significant roles in public discourse and civic education.
 
+Here we address two core issues:
+- _**FayID Generation & Management**_: Fays will scale exponentially, eventually surpassing the number of human users. This requires a scalable, user-friendly, and easily recognizable ID generation and management mechanism.
+- _**Activation State**_: To ensure iFays never operate outside their human host’s awareness or intent, we define strict activation rules. No iFay should act autonomously without explicit intent. This is governed by the open-source [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki), which specifies how a natural person and an iFay are securely paired, and under what conditions an iFay is authorized to operate in an active state.
+
 ### 2. Credential Management
 
 
