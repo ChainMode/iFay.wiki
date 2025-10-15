@@ -47,21 +47,24 @@ Just like the tycoons who first built factories, railways, and oil wells, Fays a
 
 # Why do I use "Fay" instead of "Agent" as the name
 ![](https://github.com/user-attachments/assets/abaa7266-6d33-4f9f-9970-3865309fdf07)
+
+<br>
+
 iFay differs from the definition of Agent:
 - ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
 - ***iFay***: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
 
 ---
 
-# Composition of iFay
+# Framework of iFay
 
-According to the definition of iFay, iFay can simply be considered as consisting of a descriptive file (iFay Profile) and dynamic identifier (iFay Identity).
+iFay is a runnable intelligent agent instance that requires 3 + 1 core technical layers to operate effectively. We call this the CPE + M framework, built from the ground up:
+- Context (C): The external environment in which iFay perceives and acts.
+- Protocol (P): A unified, structured semantic definition that allows software developers, hardware manufacturers, and Fay trainers to communicate seamlessly without custom point-to-point integrations.
+- Environment (E): Conceptually similar to Docker. Any Fay—regardless of its development language—can be packaged into a standard container and executed within a FayGer runtime (like a JRE-style virtual environment) across platforms and devices. This enables Fays to be embedded anywhere, on any software or hardware.
 
-- ***iFay Profile***: Used to depict the characteristics of iFay, where the host plus the fayed capabilities merge to form a complete portrait of the digital avatar:
-    - ***Host clone***: Infuses the host's will into iFay.
-    - ***Faying Capability***: Enhances iFay's abilities.
-- ***iFay Identity***: Used to allow other humans and AI avatars to identify and recognize the identity and profile, such as whose iFay this is and what it can do.
-
+To incentivize both humans and Fays to make valuable contributions, there’s a fourth layer that cuts across all three layers:
+- Merit (M): The Global Merit Chain tracks, measures, and evaluates contributions, rewarding contributors with MeriTokens. Contributions are not limited to iFays and coFays—they also include providing information assembly services, APIs, devices, runtime environments, or any other recognized value-added input.
 
 ![](https://github.com/user-attachments/assets/93317edb-04e8-4348-b2c3-c6e4872d69c0)
 
