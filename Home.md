@@ -108,7 +108,7 @@ Here we address two core issues:
 - _**Activation State**_: To ensure iFays never operate outside their human host’s awareness or intent, we define strict activation rules. No iFay should act autonomously without explicit intent. This is governed by the open-source [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki), which specifies how a natural person and an iFay are securely paired, and under what conditions an iFay is authorized to operate in an active state.
 
 ### 2. Credential Management
-Here, "Credential" is a generalized concept. For a natural person user, most of the time, the user must hold one or more tickets to have the right to use hardware or software. The following 7 types are collectively referred to as tickets (more types may be added with iterations):
+Here, "Credential" is a generalized concept. For a natural person user, most of the time, the user must hold one or more tickets to have the right to use hardware or software. The following 7 types are collectively referred to as credentials (more types may be added with iterations):
 - Identity（FayID）
 - Account / PWD
 - Certificate
@@ -117,6 +117,11 @@ Here, "Credential" is a generalized concept. For a natural person user, most of 
 - Smart Contract
 - Digital tokens ([MeriTokens](https://github.com/ChainModePilot/Global-Merit-Chain/wiki))
 
+Attention: Initially, all these tickets come from the host user. For greater security and easier management, all credentials from the host will be exchanged for a copy corresponding to the original credential. iFay uses this copy for login and authentication.
+
+Of course, we do not believe that iFay cannot have its own credentials while the host cannot use them. Therefore, each type of credential will indicate whether its original owner is the host or iFay itself.
+
+For example: When we need to verify the authenticity of personal information provided by someone, we may authorize iFay to directly log into the database for inquiry. To prevent the leakage of private data, iFay only needs to feedback whether it is true or false. 
 
 ### 3. First-Person Tracer
 
