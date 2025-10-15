@@ -71,34 +71,26 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 
 ---
 
-# Cloning the human host
+# 路线图：我们将分5步完成最终的愿景
 
-In order for iFay to proactively provide services, and ensure these services closely align with the human host's intentions and habits, iFay can store three important modules from the human host:
+We are still in the “human-operated era” — where both hardware and software rely on people interacting through interfaces to drive devices and execute functions.
 
-- ***[Host Character](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-character)***: This is a descriptive file (character.host) used to store the human host's personality. You can think of this as a static description of the host's portrait at this moment in time. The scope of personality described here is continuously expanding. New attributes and parameters will be added with iFay version upgrades.
-- ***[Host Data](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-data)***: This is a standard data schema used to store user log data. This behavioral log stores large amounts of dynamic data, including:
-  - Media files (sensual): such as photos, audio, videos.
-  - Physical detection data (physical): such as sleep time, exercise amount, step count, movement trajectory, etc..
-  - Network behavior (virtual): such as browsing history, purchase records, friend interactions.
-  - Creation history (cognitive): such as notes, documents.
-- ***[Host Authority](https://github.com/jahguo/iFay/wiki/Human-to-iFay#host-authority)***: Used to host the authorization information of natural persons, mainly including three types of authorization:
-  - Account credentials: such as login usernames and passwords, payment passwords, PIN codes, etc..
-  - Auxiliary authorization devices: such as mobile SMS applications or email addresses for receiving verification codes, authenticators, etc..
-  - Authorization credentials: sessions, tokens, and other credentials already obtained through system authentication.
+![](https://github.com/user-attachments/assets/b1e99474-de84-48fc-983a-36db55403f8e)
 
----
+Currently, the relationship between humans, devices, and service providers looks exactly like the diagram above.
 
-# Enhancing iFay's Capabilities
+## Phase 1 ：Simulate Human Operations
 
-You can simply think of iFay as a digital being with autonomous consciousness. Except that it's more powerful than its host. This power includes four aspects: Thought, Skill, Hardware, and Authority:
 
-- ***Faying Thought:*** Making iFay more intelligent by supplementing knowledge, information sources, and reasoning abilities.
-- ***Faying Skill***: Making iFay capable of almost anything by adding external technical functions.
-- ***Faying Hardware***: Enhancing control over the physical world by connecting iFay to various hardware devices.
-- ***Faying Authority***: Supplementing permissions to allow iFay to access and use systems that the host has no authority to use.
 
----
 
-# Identifying iFay
+## Phase 2 ：Direct Takeover Client
 
-iFay Identity is not a simple ID string like a phone number or user ID. In fact, a simple string does not serve the purpose of identifying one's identity. Just as you cannot tell a person's job responsibilities from their phone number. iFay Identity is a vector mapped from the iFay Profile. When being identified and invoked, iFay can deeply understand the iFay at first glance, while ensuring sensitive private information is not directly exposed to the outside world.
+
+## Phase 3 ：iFay Serves As The Interface With Virtual World
+
+
+## Phase 4 ：iFay + coFay - Comprehensive Personification of Software
+
+
+## Phase 5 ：Fays Transforms The Labor Structure And Value Distribution Model
