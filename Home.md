@@ -82,6 +82,9 @@ Currently, the relationship between humans, devices, and service providers looks
 ---
 
 ## Phase 1 ：Simulate Human Operations
+On top of the existing software and hardware architecture, we enable iFay to mimic human UI operations. To make this work, we need to achieve at least 2 things:
+1. Credential Delegation: Human users must be able to securely authorize iFay to use their [credentials](https://github.com/ChainModePilot/iFay/wiki/Definition-and-Concept#clarification-of-general-concepts) (accounts, passwords, certificates, access permissions, contracts, etc.) through a controlled and auditable delegation mechanism.
+2. Interaction with iFay: Primarily through conversational interfaces. However, careful design is required—when tasks involve higher interaction complexity or precision, structured interfaces may be more efficient than pure chat.
 
 
 ---
