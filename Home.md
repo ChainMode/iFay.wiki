@@ -59,12 +59,12 @@ iFay differs from the definition of Agent:
 # 💡 Framework of iFay
 
 iFay is a runnable intelligent agent instance that requires 3 + 1 core technical layers to operate effectively. We call this the CPE + M framework, built from the ground up:
-- Context (C): The external environment in which iFay perceives and acts.
-- Protocol (P): A unified, structured semantic definition that allows software developers, hardware manufacturers, and Fay trainers to communicate seamlessly without custom point-to-point integrations.
-- Environment (E): Conceptually similar to Docker. Any Fay—regardless of its development language—can be packaged into a standard container and executed within a FayGer runtime (like a JRE-style virtual environment) across platforms and devices. This enables Fays to be embedded anywhere, on any software or hardware.
+- _**Context (C)**_: The external environment in which iFay perceives and acts.
+- _**Protocol (P)**_: A unified, structured semantic definition that allows software developers, hardware manufacturers, and Fay trainers to communicate seamlessly without custom point-to-point integrations.
+- _**Environment (E)**_: Conceptually similar to Docker. Any Fay—regardless of its development language—can be packaged into a standard container and executed within a FayGer runtime (like a JRE-style virtual environment) across platforms and devices. This enables Fays to be embedded anywhere, on any software or hardware.
 
 To incentivize both humans and Fays to make valuable contributions, there’s a fourth layer that cuts across all three layers:
-- Merit (M): The Global Merit Chain tracks, measures, and evaluates contributions, rewarding contributors with MeriTokens. Contributions are not limited to iFays and coFays—they also include providing information assembly services, APIs, devices, runtime environments, or any other recognized value-added input.
+- _**Merit (M)**_: The Global Merit Chain tracks, measures, and evaluates contributions, rewarding contributors with MeriTokens. Contributions are not limited to iFays and coFays—they also include providing information assembly services, APIs, devices, runtime environments, or any other recognized value-added input.
 
 ![](https://github.com/user-attachments/assets/93317edb-04e8-4348-b2c3-c6e4872d69c0)
 
@@ -153,10 +153,18 @@ Ego provides a baseline paradigm, constraining (but not limited to) the followin
 - Permission boundaries
 - Working style
 
+It should be noted that embedding the Ego Model does not prevent iFay from leveraging external skills or other large models. The decision to include a mini model internally is based on two considerations:
+1. _**Offline device control**_: In scenarios where terminal devices are not connected to the internet, the embedded mini model enables local, near-field device control.
+2. _**Personality stability**_: It prevents sudden personality shifts in iFay caused by large model updates or deliberate tampering, ensuring the Ego remains consistent.
+
 ---
 
 ## 2️⃣ Phase II ：Direct Takeover Client
-
+While AI simulation of UI operations boosts efficiency, visual interfaces remain limiting:
+- Rigid design: Fixed layouts force users to re-learn interfaces across devices and apps.
+- Information bottleneck: Limited views and static elements hinder effective communication.
+- Interaction overhead: Frequent context switching reduces task efficiency.
+- High development cost: Building functional UIs requires cross-disciplinary(e.g., PMs, UI/UE, frontend R&D) coordination.
 
 ---
 
