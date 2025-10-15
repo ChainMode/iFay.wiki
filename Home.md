@@ -68,6 +68,46 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 
 ![](https://github.com/user-attachments/assets/93317edb-04e8-4348-b2c3-c6e4872d69c0)
 
+iFay itself is composed of 6 core components, structured into 4 layers (as shown in the orange part of the above diagram):
+
+## Social Layer
+It’s called the Social Layer because it governs iFay’s relationships with humans, devices, resources, and assets.
+
+This layer defines what iFay is authorized to do.
+In the early stages of the project ( see [Roadmap Phase 1](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations) ), its implementation focused solely on credential management.
+
+## Interaction Layer
+This layer serves as iFay’s interface with the external world.
+
+Much like the human body, it allows iFay to act on and perceive its environment.
+
+Accordingly, it consists of two main components:
+
+### Sense
+You can think of this layer as iFay’s sensory system — its eyes, ears, touch, and emotional state.
+To enable this, we need at least 3 core modules:
+- _**First-person Tracer**_: Simulates the host’s first-person perspective — e.g., what the host sees on a screen or interface.
+- _**Sensor**_: A generalized concept similar to the human nervous system, but with much broader coverage, capable of integrating with any external sensor.
+- _**Self-awareness**_: While the First-person Tracer looks outward, this module looks inward—monitoring the host’s reactions to infer intent, much like a skilled assistant reading their boss’s facial cues.
+
+### Action
+You can think of this layer as iFay’s motor system — its hands, feet, mouth, etc. Through it, iFay can control hardware and software. It includes at least three modules:
+- _**Simulated Operation**_: Mimics the human host’s actions, ensuring iFay can operate traditional interfaces like a person when needed.
+- _**Invoke Skill**_: Directly triggers a specific skill or executes a task, similar to a function call or API invocation.
+- _**Self-driven Behavior**_: Represents instrument-free actions, like running or push-ups — analogous to scheduled tasks or time-triggered operations in system design.
+
+
+
+## Cognition Layer
+
+### Thought
+
+
+### Skill
+
+
+## Ego Layer
+
 
 ---
 
