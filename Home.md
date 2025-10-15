@@ -81,7 +81,7 @@ Currently, the relationship between humans, devices, and service providers looks
 
 ---
 
-## Phase 1 ：Simulate Human Operations
+## 1️⃣ Phase I ：Simulate Human Operations
 On top of the existing software and hardware architecture, we enable iFay to mimic human UI operations. 
 
 ![](https://github.com/user-attachments/assets/741dfb70-7b7c-4d9e-88b6-f41f3803e996)
@@ -116,21 +116,21 @@ The purpose of this is to ensure a smooth identity transition when a personal iF
 
 ---
 
-## Phase 2 ：Direct Takeover Client
+## 2️⃣ Phase II ：Direct Takeover Client
 
 
 ---
 
-## Phase 3 ：iFay Serves As The Interface With Virtual World
+## 3️⃣ Phase III ：iFay Serves As The Interface With Virtual World
 
 
 ---
 
-## Phase 4 ：iFay + coFay - Comprehensive Personification of Software
+## 4️⃣ Phase IV ：iFay + coFay - Comprehensive Personification of Software
 
 
 ---
 
-## Phase 5 ：Fays Transforms The Labor Structure And Value Distribution Model
+## 5️⃣ Phase V ：Fays Transforms The Labor Structure And Value Distribution Model
 
 ---
