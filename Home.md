@@ -45,7 +45,7 @@ Just like the tycoons who first built factories, railways, and oil wells, Fays a
 
 ---
 
-# Differences from Agent
+# Why do I use Fay instead of Agent as the name
 ![](https://github.com/user-attachments/assets/abaa7266-6d33-4f9f-9970-3865309fdf07)
 iFay differs from the definition of Agent:
 - ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
