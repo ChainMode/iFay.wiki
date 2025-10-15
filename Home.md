@@ -37,6 +37,12 @@ Any iFay may seek assistance from other iFays and coFays, with mutual collaborat
 ### iFay becomes the primary interface of the virtual world
 Humans no longer need to operate hardware and software interfaces to trigger certain functions. they only need to tell iFay the host's motives and expectations. iFay can directly take over the hardware and software to achieve the goal. iFay can even anticipate the host's thoughts without the host explicitly stating them.
 
+### Rewards based on contributions
+Since most of the work is done by Fays, it is possible to track the process, results, and evaluations of all work. Ideally, Fays will agree on a price in advance before starting to perform tasks. From this perspective, there will be no situations where someone takes money without doing the work, or where the value is artificially inflated.
+
+### The productivity of Fays determines the wealth of their hosts.
+Just like the tycoons who first built factories, railways, and oil wells, Fays are the true source of wealth.
+
 ---
 
 # Differences from Agent
