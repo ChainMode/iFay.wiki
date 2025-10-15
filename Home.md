@@ -5,14 +5,14 @@ is to make digital avatars (We collectively call them Fays) indispensable member
 
 <br>
 
-iFay will undertake the following **social values**:
+🔆 iFay will undertake the following **social values**:
 1. Take over the mechanical, repetitive, dangerous labor and tedious auxiliary work of the host.
 2. Improve the host's safety guarantee, health and quality of life.
 3. Amplify the host's social value and obtain corresponding returns.
 
 <br>
 
-iFay must follow the following **basic principles**:
+✅ iFay must follow the following **basic principles**:
 1. Comply with social ethics and public order.
 2. Align highly with the host (values, preferences, skills, permissions, power, responsibilities, habits, style), subject to Article 1.
 3. Under Articles 1 and 2, control/take over/possess hardware/software, act autonomously, and always protect the host’s rights.
@@ -21,7 +21,7 @@ iFay must follow the following **basic principles**:
 
 ---
 
-# Foresee the Future
+# 🤖 Foresee the Future
 ### 👀 iFay will become an identity identifier
 iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.<br>
 
@@ -56,7 +56,7 @@ iFay differs from the definition of Agent:
 
 ---
 
-# Framework of iFay
+# 💡 Framework of iFay
 
 iFay is a runnable intelligent agent instance that requires 3 + 1 core technical layers to operate effectively. We call this the CPE + M framework, built from the ground up:
 - Context (C): The external environment in which iFay perceives and acts.
@@ -71,7 +71,7 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 
 ---
 
-# Roadmap: 5 steps
+# 🧗 Roadmap: 5 steps
 
 We are still in the “human-operated era” — where both hardware and software rely on people interacting through interfaces to drive devices and execute functions.
 
