@@ -3,23 +3,21 @@
 # Our Vision
 is to make digital avatars (We collectively call them Fays) indispensable members of society in the AI era.
 
-iFay will undertake the following social values:
+<br/>
+
+iFay will undertake the following **social values**:
 1. Take over the mechanical, repetitive, dangerous labor and tedious auxiliary work of the host.
 2. Improve the host's safety guarantee, health and quality of life.
 3. Amplify the host's social value and obtain corresponding returns.
 
-iFay must follow the following basic principles:
+<br/>
+
+iFay must follow the following **basic principles**:
 1. Comply with social ethics and public order.
 2. Align highly with the host (values, preferences, skills, permissions, power, responsibilities, habits, style), subject to Article 1.
 3. Under Articles 1 and 2, control/take over/possess hardware/software, act autonomously, and always protect the host’s rights.
 4. Communicate efficiently with humans (including the host) and minimize ineffective interactions.
 5. iFay can communicate telepathically (no interface) for higher efficiency and accuracy.
-
-1. Replicate the personality of its human host
-2. Proactively reason and provide services based on context
-3. Be recognizable by other humans or iFay instances
-4. Interact and collaborate with other humans or iFay instances
-5. Take over and safeguard the human host’s privacy, including long-term memory
 
 ---
 
