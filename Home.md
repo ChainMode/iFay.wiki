@@ -71,7 +71,7 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 
 ---
 
-# 路线图：我们将分5步完成最终的愿景
+#Roadmap: 5 steps
 
 We are still in the “human-operated era” — where both hardware and software rely on people interacting through interfaces to drive devices and execute functions.
 
