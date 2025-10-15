@@ -3,14 +3,14 @@
 # Our Vision
 is to make digital avatars (We collectively call them Fays) indispensable members of society in the AI era.
 
-<br/>
+<br>
 
 iFay will undertake the following **social values**:
 1. Take over the mechanical, repetitive, dangerous labor and tedious auxiliary work of the host.
 2. Improve the host's safety guarantee, health and quality of life.
 3. Amplify the host's social value and obtain corresponding returns.
 
-<br/>
+<br>
 
 iFay must follow the following **basic principles**:
 1. Comply with social ethics and public order.
@@ -21,12 +21,18 @@ iFay must follow the following **basic principles**:
 
 ---
 
-# Host Dependency
-iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.
+# Foresee the Future
+### iFay will become an identity identifier
+iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.<br>
 
-iFay does not operate independently of natural persons. Later we will introduce the definition of coFay(Common Fay). coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.
+### Strongly bound to a natural person
+iFay is merely the avatar of a specific natural person and cannot operate in a free state. When it is "Faying" with a natural person, iFay is activated; when it is in a state of "Separating" from the host, it enters a dormant state.
 
-It is particularly emphasized that the difference between iFay and coFay must be distinguished.
+### A large number of public service Fays emerge
+coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.<br>
+
+### iFay and coFay can collaborate directly
+Any iFay may seek assistance from other iFays and coFays, with mutual collaboration to accomplish tasks. Communication between Fays eliminates UI-induced information loss, enabling higher efficiency and accuracy.
 
 ---
 
