@@ -71,7 +71,7 @@ To incentivize both humans and Fays to make valuable contributions, there’s a 
 
 ---
 
-#Roadmap: 5 steps
+# Roadmap: 5 steps
 
 We are still in the “human-operated era” — where both hardware and software rely on people interacting through interfaces to drive devices and execute functions.
 
@@ -79,18 +79,28 @@ We are still in the “human-operated era” — where both hardware and softwar
 
 Currently, the relationship between humans, devices, and service providers looks exactly like the diagram above.
 
+---
+
 ## Phase 1 ：Simulate Human Operations
 
 
-
+---
 
 ## Phase 2 ：Direct Takeover Client
 
 
+---
+
 ## Phase 3 ：iFay Serves As The Interface With Virtual World
 
+
+---
 
 ## Phase 4 ：iFay + coFay - Comprehensive Personification of Software
 
 
+---
+
 ## Phase 5 ：Fays Transforms The Labor Structure And Value Distribution Model
+
+---
