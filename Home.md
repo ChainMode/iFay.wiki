@@ -99,7 +99,9 @@ Based on the above ideas, when we release iFay v1.0, it will include the followi
 
 
 ### 1. FayID
+This is the unique identifier of an iFay. In fact, both iFay and [coFay](https://github.com/ChainModePilot/coFay/wiki) are assigned a unified unique ID.
 
+The purpose of this is to ensure a smooth identity transition when a personal iFay eventually takes on meaningful social roles—much like how some individual YouTubers evolve to play significant roles in public discourse and civic education.
 
 ### 2. Credential Management
 
