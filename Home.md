@@ -31,7 +31,7 @@ iFay is merely the avatar of a specific natural person and cannot operate in a f
 ### A large number of public service Fays emerge
 coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.<br>
 
-### iFay and coFay can collaborate directly
+### iFay and coFay can communicate telepathically
 Any iFay may seek assistance from other iFays and coFays, with mutual collaboration to accomplish tasks. Communication between Fays eliminates UI-induced information loss, enabling higher efficiency and accuracy.
 
 ---
