@@ -3,7 +3,7 @@
 
 iFay (Individual Fay) is an AI avatar that integrates the user's human personality and digital capabilities.
 
-- [Definition](https://github.com/ChainModePilot/iFay/wiki/Definition)
+- [Definition and Concept](https://github.com/ChainModePilot/iFay/wiki/Definition-and-Concept)
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
