@@ -180,8 +180,12 @@ In contrast, if terminal devices support a client protocol (as shown above), iFa
 I did set two protocols here that apply to terminals:
 - [Control Authority Protocol( CAP )](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki):It is used to take over the hardware and specific software of the terminal, directly call drivers, local interfaces, and commands, with the purpose of enabling iFay to control the terminal.
 - [Data-Tunnel-Protocol( DTP )](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki): This is a bidirectional transmission protocol:
-  - erminal → iFay: Persistent user data storage and data guardianship.
+  - Terminal → iFay: Persistent user data storage and data guardianship.
   - iFay → Terminal: Data enrichment and personalized processing.
+
+In the diagram below, the blue sections correspond to these two protocols, targeting device functionality and data respectively.
+
+![](https://github.com/user-attachments/assets/43147900-fa8d-499e-a3e6-3b5e61a5f32d)
 
 
 
