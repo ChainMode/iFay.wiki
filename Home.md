@@ -171,17 +171,17 @@ While AI simulation of UI operations boosts efficiency, visual interfaces remain
 ![](https://github.com/user-attachments/assets/6cc18b8e-a497-4ee0-a2f6-745fcd9d6f5d)
 
 In contrast, if terminal devices support a client protocol (as shown above), iFay can directly control the hardware or software. This approach addresses all five issues above:
-- Unlimited output: Information is no longer constrained by UI display limitations.
-- Intent-based interaction: Users express intent, and iFay translates it into API calls or commands.
-- Rich data, concise delivery: Terminals can output rich, structured data, which iFay filters and summarizes into clear, essential information.
-- Direct transmission: No visual rendering required, enabling more efficient data flow.
-- No frontend needed: UI design and development can be minimized or even eliminated.
+- 😜 _**Unlimited output**_: Information is no longer constrained by UI display limitations.
+- 😍 _**Intent-based interaction**_: Users express intent, and iFay translates it into API calls or commands.
+- 🤣 _**Rich data, concise delivery**_: Terminals can output rich, structured data, which iFay filters and summarizes into clear, essential information.
+- 😇 _**Direct transmission**_: No visual rendering required, enabling more efficient data flow.
+- 😘 _**No frontend needed**_: UI design and development can be minimized or even eliminated.
 
 I did set two protocols here that apply to terminals:
 - [Control Authority Protocol( CAP )](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki):It is used to take over the hardware and specific software of the terminal, directly call drivers, local interfaces, and commands, with the purpose of enabling iFay to control the terminal.
 - [Data-Tunnel-Protocol( DTP )](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki): This is a bidirectional transmission protocol:
-  - Terminal → iFay: Persistent user data storage and data guardianship.
-  - iFay → Terminal: Data enrichment and personalized processing.
+  - _**Terminal → iFay**_: Persistent user data storage and data guardianship.
+  - _**iFay → Terminal**_: Data enrichment and personalized processing.
 
 In the diagram below, the blue sections correspond to these two protocols, targeting device functionality and data respectively.
 
