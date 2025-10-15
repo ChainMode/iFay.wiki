@@ -124,12 +124,34 @@ Of course, we do not believe that iFay cannot have its own credentials while the
 For example: When we need to verify the authenticity of personal information provided by someone, we may authorize iFay to directly log into the database for inquiry. To prevent the leakage of private data, iFay only needs to feedback whether it is true or false. 
 
 ### 3. First-Person Tracer
+To enable iFay to work directly with existing software—without waiting for every application to be redesigned for AI must have at least visual and auditory capabilities.
 
+We emphasize vision over parsing structured documents (e.g., HTML) because many document elements are not perceptible to humans. Hidden elements, such as SEO keyword stuffing, often add no real value to the user experience.
+
+By aligning its sensory perception with that of its human host, iFay can make judgments and decisions that closely mirror human intent.
+
+The key challenge lies in enabling hand–eye coordination for iFay. Visual and auditory perception must go beyond passively processing software feedback — iFay also needs to track changes resulting from its own actions.
+
+For example, it must follow cursor movements, detect newly exposed areas after a window is moved, and adapt to dynamic interface shifts. This requires first-person perspective tracking tightly coupled with simulated interactions, ensuring iFay perceives and reacts to the environment as a human operator would.
 
 ### 4. Simulated Operation
+Here, we specifically refer to simulating human-like interactions with the UI. iFay doesn’t just click—it may drag, scroll, perform edge gestures, or multi-finger gestures, depending on the interface components.
 
+The core challenge is that customizing an operation sequence for every interface is infeasible. Instead, iFay’s simulated interactions must also emulate human exploration of the interface, using feedback from first-person perspective tracing to determine which actions are possible or effective. This approach differs fundamentally from traditional RPA implementations, which rely on pre-defined scripts rather than adaptive, perception-driven exploration.
 
 ### 5. Ego Model
+We call it **[Ego](https://github.com/ChainModePilot/Ego/wiki)**, emphasizing that it is not a large AGI model. Ego is aligned with the profile of a specific individual or role.
+
+Many ultra-large models aiming for AGI face a key limitation: no matter how broad their knowledge and skills, they cannot fully satisfy the unique preferences and context of every person or scenario.
+
+Ego provides a baseline paradigm, constraining (but not limited to) the following dimensions:
+- Value orientation
+- Interest preferences
+- Habits
+- Cognitive boundaries
+- Skill boundaries
+- Permission boundaries
+- Working style
 
 ---
 
