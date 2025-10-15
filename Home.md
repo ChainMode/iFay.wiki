@@ -108,7 +108,7 @@ Here we address two core issues:
 - _**Activation State**_: To ensure iFays never operate outside their human host’s awareness or intent, we define strict activation rules. No iFay should act autonomously without explicit intent. This is governed by the open-source [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki), which specifies how a natural person and an iFay are securely paired, and under what conditions an iFay is authorized to operate in an active state.
 
 ### 2. Credential Management
-这里的 Credential 是一个泛化的概念。对于一个自然人用户来说，大部分时候用户都要持有一个或多个票据才有权使用硬件或软件。以下 7 中类型我们统称为票据（随着迭代可能还会增加）：
+Here, "Credential" is a generalized concept. For a natural person user, most of the time, the user must hold one or more tickets to have the right to use hardware or software. The following 7 types are collectively referred to as tickets (more types may be added with iterations):
 - Identity（FayID）
 - Account / PWD
 - Certificate
