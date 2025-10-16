@@ -51,7 +51,13 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
   - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
 
-- [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+- #### FayGer(Virtual Runtime 
+Environment)
+  - Cross-language build tool
+  - Cross-platform runtime container
+
+
+- ####[iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
     - [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
