@@ -179,7 +179,15 @@ The host only needs to communicate with their own iFay, which then invokes the r
 
 Since the interface through which the host views information is composed and rendered by iFay, it effectively plays the role of a browser.
 
+Since the core motivation for introducing iFay is to make it an intelligent extension beyond the host, its enhanced capabilities are achieved through Registered Skills.
+In the realm of Thought, we introduce the following module:
 
+### Thought → External Knowledge
+
+From an implementation perspective, we treat external knowledge bases and models as a type of Skill, enabling iFay to access external intelligence as if it were consulting a knowledge hub or an expert advisor.
+Knowledge and information acquired through this Skill are managed together with iFay’s Personal Data, ultimately enabling intelligence that surpasses the host’s own capabilities.
+
+<br>
 
 ---
 
