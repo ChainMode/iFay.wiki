@@ -3,12 +3,12 @@
 
 iFay (Individual Fay) is an AI avatar that integrates the user's human personality and digital capabilities.
 
-- ### Overview
+- #### Overview
 
   - [Our Vision](https://github.com/ChainModePilot/iFay/wiki#our-vision)
   - [Foresee the Future](https://github.com/ChainModePilot/iFay/wiki#-foresee-the-future)
   - [Dictionary: Definition & Concept](https://github.com/ChainModePilot/iFay/wiki/Definition-and-Concept)
-  - [Why do I use "Fay" instead of "Agent" as the name](https://github.com/ChainModePilot/iFay/wiki#%EF%B8%8F-why-do-i-use-fay-instead-of-agent-as-the-name)
+  - [Why is "Fay"](https://github.com/ChainModePilot/iFay/wiki#%EF%B8%8F-why-do-i-use-fay-instead-of-agent-as-the-name)
   - [Framework of iFay](https://github.com/ChainModePilot/iFay/wiki#-framework-of-ifay)
   - [Roadmap: 5 steps](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps)
     - [Phase 1：Simulate Human Operations](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps)
@@ -17,10 +17,18 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - [Phase 4：iFay + coFay - Comprehensive Personification of Software](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#4%EF%B8%8F%E2%83%A3-phase-iv-ifay--cofay---comprehensive-personification-of-software)
     - [Phase 5：Fays Transforms The Labor Structure And Value Distribution Model](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#5%EF%B8%8F%E2%83%A3-phase-v-fays-transforms-the-labor-structure-and-value-distribution-model)
 
-### Social Layer
-### Interaction Layer
-### Cognition Layer
-### Ego Layer
+- #### iFay Entity
+
+  - Social Layer
+    - Credentials Management
+  - Interaction Layer
+    - Sense Organ
+    - Action Organ
+  - Cognition Layer
+    - Thought Organ
+    - Skill Organ
+  - Ego Layer
+    - Ego Mini Model
 
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
