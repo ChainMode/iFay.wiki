@@ -57,9 +57,9 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
       - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
       - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
   - Application Developer
-    - Enable iFay to possess applications
-    - Enable hardware devices to be possessed by iFay
-    - Provide cloud-based FayGer runtime environments
+    - Support Fayling with APP
+    - Support Fayling with Hardware Device
+    - Support cloud-based FayGer runtime environments
   - Service Provider Developers
     - Develop and build iFay Entities
 
