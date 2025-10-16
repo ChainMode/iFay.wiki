@@ -82,6 +82,7 @@ iFay itself is composed of 6 core components, structured into 4 layers (as shown
 - Ego Layer
 
 <br>
+---
 
 ## 🤝 Social Layer
 It’s called the Social Layer because it governs iFay’s relationships with humans, devices, resources, and assets.
