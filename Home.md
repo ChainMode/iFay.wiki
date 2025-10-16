@@ -254,9 +254,21 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 ## 4️⃣ Phase IV ：iFay + coFay - Comprehensive Personification of Software
 
+![](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
+
+![](https://github.com/user-attachments/assets/0b27ce04-6b7c-48d2-88e3-afdd779746af)
+
+
+
 
 ---
 
 ## 5️⃣ Phase V ：Fays Transforms The Labor Structure And Value Distribution Model
+
+![](https://github.com/user-attachments/assets/d338e848-32c0-4f3d-9fb9-d5f5982263ab)
+
+
+
+
 
 ---
