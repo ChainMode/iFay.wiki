@@ -55,7 +55,6 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - Cross-language build tool
   - Cross-platform runtime container
 
-
 - #### [iFay Application](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
   - Obtain your own iFay
   - Faying: Connect with iFay
@@ -68,7 +67,6 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - Control hardware devices
     - Control software
 
-
 - #### Developer Guide
   - Fay Ecosystem Developer
   - Application Developer
@@ -77,12 +75,6 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - Provide cloud-based FayGer runtime environments
   - Service Provider Developers
     - Develop and build iFay Entities
-  
-
-- [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
-    - [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
-    - [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
-    - [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
 
 - [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
     - [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
@@ -107,4 +99,3 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
         - [SSO](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#sso)
         - [OAuth](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#oauth)
         - [Fingerprint](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#fingerprint)
-- Cases
