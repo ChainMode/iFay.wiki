@@ -66,7 +66,8 @@ iFay is a runnable intelligent agent instance that requires 3 + 1 core technical
 To incentivize both humans and Fays to make valuable contributions, there’s a fourth layer that cuts across all three layers:
 - _**Merit (M)**_: The Global Merit Chain tracks, measures, and evaluates contributions, rewarding contributors with MeriTokens. Contributions are not limited to iFays and coFays—they also include providing information assembly services, APIs, devices, runtime environments, or any other recognized value-added input.
 
-![](https://github.com/user-attachments/assets/93317edb-04e8-4348-b2c3-c6e4872d69c0)
+![iFay Framework Alpha 1](https://github.com/user-attachments/assets/10312d2d-b2b9-41e3-85c9-af8fc8000efc)
+
 
 iFay itself is composed of 6 core components, structured into 4 layers (as shown in the orange part of the above diagram):
 - Social Layer
@@ -130,7 +131,7 @@ Currently, the relationship between humans, devices, and service providers looks
 ## 1️⃣ Phase I ：Simulate Human Operations
 On top of the existing software and hardware architecture, we enable iFay to mimic human UI operations. 
 
-![](https://github.com/user-attachments/assets/741dfb70-7b7c-4d9e-88b6-f41f3803e996)
+![Thinking of Phase I](https://github.com/user-attachments/assets/741dfb70-7b7c-4d9e-88b6-f41f3803e996)
 
 
 To make this work, we need to achieve at least 2 things:
@@ -141,7 +142,7 @@ To make this work, we need to achieve at least 2 things:
 
 Based on the above ideas, when we release iFay v1.0, it will include the following 5 modules(that is, the orange part in the figure below):
 
-![](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
+![Phase I: Simulate Human Operations](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
 
 
 ### 1. FayID
@@ -214,7 +215,7 @@ While AI simulation of UI operations boosts efficiency, visual interfaces remain
 - 😰 _**Low information transfer efficiency**_: Intent must be translated into a visual interface before being fed back to the machine through user actions.
 - 🙄 _**High development cost**_: Building functional UIs requires cross-disciplinary(e.g., PMs, UI/UE, frontend R&D) coordination.
 
-![](https://github.com/user-attachments/assets/6cc18b8e-a497-4ee0-a2f6-745fcd9d6f5d)
+![Thinking of Phase II](https://github.com/user-attachments/assets/6cc18b8e-a497-4ee0-a2f6-745fcd9d6f5d)
 
 In contrast, if terminal devices support a client protocol (as shown above), iFay can directly control the hardware or software. This approach addresses all five issues above:
 - 😜 _**Unlimited output**_: Information is no longer constrained by UI display limitations.
@@ -224,14 +225,38 @@ In contrast, if terminal devices support a client protocol (as shown above), iFa
 - 😘 _**No frontend needed**_: UI design and development can be minimized or even eliminated.
 
 I did set two protocols here that apply to terminals:
-- [Control Authority Protocol( CAP )](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki):It is used to take over the hardware and specific software of the terminal, directly call drivers, local interfaces, and commands, with the purpose of enabling iFay to control the terminal.
-- [Data-Tunnel-Protocol( DTP )](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki): This is a bidirectional transmission protocol:
+- [Control Authority Protocol(CAP)](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki):It is used to take over the hardware and specific software of the terminal, directly call drivers, local interfaces, and commands, with the purpose of enabling iFay to control the terminal.
+- [Data Tunnel Protocol(DTP)](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki): This is a bidirectional transmission protocol:
   - _**Terminal → iFay**_: Persistent user data storage and data guardianship.
   - _**iFay → Terminal**_: Data enrichment and personalized processing.
 
 In the diagram below, the blue sections correspond to these two protocols, targeting device functionality and data respectively.
 
-![](https://github.com/user-attachments/assets/43147900-fa8d-499e-a3e6-3b5e61a5f32d)
+![Phase II: Direct Takeover Client](https://github.com/user-attachments/assets/0863da99-1899-4404-9ae6-0abb4e996dc6)
+
+
+Compared to [Phase I](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations), iFay has added five new internal modules, starting with:
+
+### Sensor
+The Sensor must be implemented on top of the Authority Protocol and Data Tunnel Protocol. It serves as the bridge to terminal device sensors, receiving data streams from the external environment — which is why we call it iFay’s nervous system.
+
+Crucially, iFay doesn’t need to process all incoming data at all times. The Sensor can dynamically adjust its sensitivity to better match the surrounding context.
+
+Think of the Sensor as a sensitivity regulator. The actual interface to the outside world is managed by Device Driver and Personal Data Heap.
+
+### Device Driver Hub
+需要澄清的是这里并不是只针对哪一个设备的驱动，也不是一组驱动的集合。而是驱动程序的转接坞，确保在持续集成新的设备驱动时
+
+
+### Personal Data Heap
+
+
+### Invoke Skill
+
+
+### Registered Skill
+
+
 
 
 
@@ -240,11 +265,10 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 ## 3️⃣ Phase III ：iFay Serves As The Interface With Virtual World
 
-![](https://github.com/user-attachments/assets/44c49848-489d-4145-b4eb-47ed15d7c426)
+![Thinking of Phase III](https://github.com/user-attachments/assets/44c49848-489d-4145-b4eb-47ed15d7c426)
 
 
-![](https://github.com/user-attachments/assets/41c6c718-53a9-4b8f-94b9-9177053c5a88)
-
+![Phase III: iFay Serves As The Interface With Virtual World](https://github.com/user-attachments/assets/97818b75-5cb2-457f-8ce9-9cb74c8dcb94)
 
 
 
@@ -254,9 +278,9 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 ## 4️⃣ Phase IV ：iFay + coFay - Comprehensive Personification of Software
 
-![](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
+![Thinking of Phase IV](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
 
-![](https://github.com/user-attachments/assets/0b27ce04-6b7c-48d2-88e3-afdd779746af)
+![Phase IV: iFay + coFay - Comprehensive Personification of Software](https://github.com/user-attachments/assets/8bdf24c3-e5dc-4d91-8e9b-ba4807e1fb88)
 
 
 
@@ -265,7 +289,7 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 ## 5️⃣ Phase V ：Fays Transforms The Labor Structure And Value Distribution Model
 
-![](https://github.com/user-attachments/assets/d338e848-32c0-4f3d-9fb9-d5f5982263ab)
+![Thinking of Phase V](https://github.com/user-attachments/assets/d338e848-32c0-4f3d-9fb9-d5f5982263ab)
 
 
 
