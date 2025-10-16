@@ -240,6 +240,15 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 ## 3️⃣ Phase III ：iFay Serves As The Interface With Virtual World
 
+![](https://github.com/user-attachments/assets/44c49848-489d-4145-b4eb-47ed15d7c426)
+
+
+![](https://github.com/user-attachments/assets/41c6c718-53a9-4b8f-94b9-9177053c5a88)
+
+
+
+
+
 
 ---
 
