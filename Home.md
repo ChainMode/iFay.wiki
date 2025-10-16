@@ -237,35 +237,34 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 Compared to [Phase I](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations), iFay has added five new internal modules, starting with:
 
-### Sensor
+### Sense → Sensor
 The Sensor must be implemented on top of the Authority Protocol and Data Tunnel Protocol. It serves as the bridge to terminal device sensors, receiving data streams from the external environment — which is why we call it iFay’s nervous system.
 
 Crucially, iFay doesn’t need to process all incoming data at all times. The Sensor can dynamically adjust its sensitivity to better match the surrounding context.
 
 Think of the Sensor as a sensitivity regulator. The actual interface to the outside world is managed by Device Driver and Personal Data Heap.
 
-### Device Driver Hub
+### Skill → Device Driver Hub
 To clarify, this is not a single device driver nor a collection of drivers.
 
 It functions as a driver hub layer, ensuring that as new device drivers are continuously integrated, iFay’s internal architecture remains stable and does not require modification with each update.
 
-
-### Personal Data Heap
-This component is responsible for managing all of iFay’s private data in a unified way. It supports multiple storage formats and locations — for example, part of the data may reside in iFay’s runtime memory, part in Google Drive, and part in a dedicated vector database.
-
-From iFay’s internal perspective, it only needs to read from and write to the Heap, regardless of where or how the data is physically stored.
-
-
-### Invoke Skill
-This is iFay’s primary Action — essentially, you can think of it as a call or invocation behavior.
-
-
-### Registered Skill
+### Skill → Registered Skill
 Registration is a prerequisite for any iFay Action.
 
 When a Skill is registered with iFay, it means iFay can invoke it at any time. Registration goes beyond simple record-keeping — it often serves as a pre-authorization step, ensuring that no extra authentication is needed during execution, thus reducing latency.
 
 Another key benefit is offline resilience: when iFay is offline, it can cache pending Actions and execute them asynchronously once the connection is restored.
+
+### Thought → Personal Data Heap
+This component is responsible for managing all of iFay’s private data in a unified way. It supports multiple storage formats and locations — for example, part of the data may reside in iFay’s runtime memory, part in Google Drive, and part in a dedicated vector database.
+
+From iFay’s internal perspective, it only needs to read from and write to the Heap, regardless of where or how the data is physically stored.
+
+
+### Action → Invoke Skill
+This is iFay’s primary Action — essentially, you can think of it as a call or invocation behavior.
+
 
 
 ---
