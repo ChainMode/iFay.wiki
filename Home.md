@@ -106,15 +106,23 @@ You can think of this layer as iFay’s motor system — its hands, feet, mouth,
 
 
 ## 🧠 Cognition Layer
+This layer defines what iFay understands, remembers, knows, and is capable of doing.
 
 ### Thought
+This layer represents iFay’s cognitive capacity. It encompasses the host user’s data and iFay’s personal data, functioning as long-term persistent memory.
 
+It also includes external knowledge sources — think of these as information a person should know but has forgotten or never fully learned. iFay provides a mechanism to recover and integrate this knowledge.
 
 ### Skill
+This represents capabilities, expertise, and permissions.
 
+Important distinction:
+- Skill = what iFay can do
+- Action = iFay actually doing it
 
 ## 🧬 Ego Layer
-
+This layer is responsible for shaping iFay’s personality.
+For details, refer to [Ego Model](https://github.com/ChainModePilot/iFay/wiki#5-ego-model).
 
 ---
 
