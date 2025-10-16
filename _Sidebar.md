@@ -43,7 +43,7 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - [Ego Mini Model](https://github.com/ChainModePilot/Ego/wiki)
 
 - #### Developer Guide
-  - Ecosystem Developer
+  - Open source project Developer
     - Data Model
     - FayGer( Virtual Runtime Environment )
       - Cross-language build tool
@@ -57,9 +57,10 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
       - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
       - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
   - Application Developer
-    - Support Fayling with APP
-    - Support Fayling with Hardware Device
-    - Support cloud-based FayGer runtime environments
+    - APP support Fayling with iFay
+    - Hardware Device support Fayling with iFay
+    - Cloud deploy FayGer runtime environments
+    - Share Skills with iFay
   - Service Provider Developers
     - Develop and build iFay Entities
 
