@@ -142,7 +142,7 @@ To make this work, we need to achieve at least 2 things:
 
 Based on the above ideas, when we release iFay v1.0, it will include the following 5 modules(that is, the orange part in the figure below):
 
-![Phase I: Simulate Human Operations](https://github.com/user-attachments/assets/a3cae14f-8381-4b98-9b0c-86c922240d22)
+![Phase I: Simulate Human Operations](https://github.com/user-attachments/assets/f61740ae-29ec-403b-815a-18c134cc6306)
 
 
 ### 1. FayID
