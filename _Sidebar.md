@@ -45,6 +45,7 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
 - #### Protocols
   - [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki)
   - [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)
+    - Modular Multimodal Messages
   - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)
   - [Control Authority Protocol](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki)
   - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
