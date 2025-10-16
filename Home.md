@@ -19,6 +19,8 @@ is to make digital avatars (We collectively call them Fays) indispensable member
 4. Communicate efficiently with humans (including the host) and minimize ineffective interactions.
 5. iFay can communicate telepathically (no interface) for higher efficiency and accuracy.
 
+<br>
+
 ---
 
 # 🤖 Foresee the Future
@@ -43,6 +45,8 @@ Since most of the work is done by Fays, it is possible to track the process, res
 ### 📣 The productivity of Fays determines the wealth of their hosts.
 Just like the tycoons who first built factories, railways, and oil wells, Fays are the true source of wealth.
 
+<br>
+
 ---
 
 # ⁉️ Why do I use "Fay" instead of "Agent" as the name
@@ -53,6 +57,8 @@ Just like the tycoons who first built factories, railways, and oil wells, Fays a
 iFay differs from the definition of Agent:
 - ***Agent***: Considered an application form with specific intelligent functions. When different users like Isabel and Milson use the same Agent, the Agent will exhibit the same values and functionality.
 - ***iFay***: Has distinct personal characteristics. For example, for a human user like Isabel, she can name her iFay "Chabela." You can think of Chabela as an enhanced version of Isabel. She not only possesses Isabel's personality, preferences, knowledge background, memories, etc. As Isabel's host, she can also artificially add more professional knowledge and skills to Chabela, making her more powerful.
+
+<br>
 
 ---
 
