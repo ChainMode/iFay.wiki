@@ -22,25 +22,25 @@ is to make digital avatars (We collectively call them Fays) indispensable member
 ---
 
 # 🤖 Foresee the Future
-### ☎️ iFay will become an identity identifier
+### 📣 iFay will become an identity identifier
 iFay is designed as an accessory to a specific natural person. The relationship between iFay and a natural person is similar to the relationship between a phone number, email address, Facebook account and a natural person.<br>
 
-### ☎️ Strongly bound to a natural person
+### 📣 Strongly bound to a natural person
 iFay is merely the avatar of a specific natural person and cannot operate in a free state. When it is "Faying" with a natural person, iFay is activated; when it is in a state of "Separating" from the host, it enters a dormant state.
 
-### ☎️ A large number of public service Fays emerge
+### 📣 A large number of public service Fays emerge
 coFay is designed to fulfill a public role, such as police officer, doctor, teacher, etc. Of course, it can be further specialized, such as IELTS tutors, child psychologists, and so on.<br>
 
-### ☎️ iFay and coFay can communicate telepathically
+### 📣 iFay and coFay can communicate telepathically
 Any iFay may seek assistance from other iFays and coFays, with mutual collaboration to accomplish tasks. Communication between Fays eliminates UI-induced information loss, enabling higher efficiency and accuracy.<br>
 
-### ☎️ iFay becomes the primary interface of the virtual world
+### 📣 iFay becomes the primary interface of the virtual world
 Humans no longer need to operate hardware and software interfaces to trigger certain functions. they only need to tell iFay the host's motives and expectations. iFay can directly take over the hardware and software to achieve the goal. iFay can even anticipate the host's thoughts without the host explicitly stating them.
 
-### ☎️ Rewards based on contributions
+### 📣 Rewards based on contributions
 Since most of the work is done by Fays, it is possible to track the process, results, and evaluations of all work. Ideally, Fays will agree on a price in advance before starting to perform tasks. From this perspective, there will be no situations where someone takes money without doing the work, or where the value is artificially inflated.
 
-### ☎️ The productivity of Fays determines the wealth of their hosts.
+### 📣 The productivity of Fays determines the wealth of their hosts.
 Just like the tycoons who first built factories, railways, and oil wells, Fays are the true source of wealth.
 
 ---
