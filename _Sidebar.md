@@ -42,18 +42,27 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - Ego Layer
     - [Ego Mini Model](https://github.com/ChainModePilot/Ego/wiki)
 
-- #### Protocols
-  - [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki)
-  - [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)
-    - Modular Multimodal Messages
-  - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)
-  - [Control Authority Protocol](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki)
-  - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
-  - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
+- #### Developer Guide
+  - Ecosystem Developer
+    - Data Model
+    - FayGer( Virtual Runtime Environment )
+      - Cross-language build tool
+      - Cross-platform runtime container
+    - Protocols
+      - [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki)
+      - [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)
+        - Modular Multimodal Messages
+      - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)
+      - [Control Authority Protocol](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki)
+      - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
+      - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
+  - Application Developer
+    - Enable iFay to possess applications
+    - Enable hardware devices to be possessed by iFay
+    - Provide cloud-based FayGer runtime environments
+  - Service Provider Developers
+    - Develop and build iFay Entities
 
-- #### FayGer( Virtual Runtime Environment )
-  - Cross-language build tool
-  - Cross-platform runtime container
 
 - #### [iFay Application](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
   - Obtain your own iFay
@@ -67,11 +76,3 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - Control hardware devices
     - Control software
 
-- #### Developer Guide
-  - Fay Ecosystem Developer
-  - Application Developer
-    - Enable iFay to possess applications
-    - Enable hardware devices to be possessed by iFay
-    - Provide cloud-based FayGer runtime environments
-  - Service Provider Developers
-    - Develop and build iFay Entities
