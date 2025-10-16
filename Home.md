@@ -245,20 +245,27 @@ Crucially, iFay doesn’t need to process all incoming data at all times. The Se
 Think of the Sensor as a sensitivity regulator. The actual interface to the outside world is managed by Device Driver and Personal Data Heap.
 
 ### Device Driver Hub
-需要澄清的是这里并不是只针对哪一个设备的驱动，也不是一组驱动的集合。而是驱动程序的转接坞，确保在持续集成新的设备驱动时
+To clarify, this is not a single device driver nor a collection of drivers.
+
+It functions as a driver hub layer, ensuring that as new device drivers are continuously integrated, iFay’s internal architecture remains stable and does not require modification with each update.
 
 
 ### Personal Data Heap
+This component is responsible for managing all of iFay’s private data in a unified way. It supports multiple storage formats and locations — for example, part of the data may reside in iFay’s runtime memory, part in Google Drive, and part in a dedicated vector database.
+
+From iFay’s internal perspective, it only needs to read from and write to the Heap, regardless of where or how the data is physically stored.
 
 
 ### Invoke Skill
+This is iFay’s primary Action — essentially, you can think of it as a call or invocation behavior.
 
 
 ### Registered Skill
+Registration is a prerequisite for any iFay Action.
 
+When a Skill is registered with iFay, it means iFay can invoke it at any time. Registration goes beyond simple record-keeping — it often serves as a pre-authorization step, ensuring that no extra authentication is needed during execution, thus reducing latency.
 
-
-
+Another key benefit is offline resilience: when iFay is offline, it can cache pending Actions and execute them asynchronously once the connection is restored.
 
 
 ---
