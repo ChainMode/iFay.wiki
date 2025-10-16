@@ -4,6 +4,13 @@
 iFay (Individual Fay) is an AI avatar that integrates the user's human personality and digital capabilities.
 - [Overview](https://github.com/ChainModePilot/iFay/wiki)
 - [Definition and Concept](https://github.com/ChainModePilot/iFay/wiki/Definition-and-Concept)
+- [Roadmap: 5 steps](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps)
+    - [Phase 1：Simulate Human Operations](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps)
+    - [Phase 2：Direct Takeover Client](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#2%EF%B8%8F%E2%83%A3-phase-ii-direct-takeover-client)
+    - [Phase 3：iFay Serves As The Interface With Virtual World](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#3%EF%B8%8F%E2%83%A3-phase-iii-ifay-serves-as-the-interface-with-virtual-world)
+    - [Phase 4：iFay + coFay - Comprehensive Personification of Software](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#4%EF%B8%8F%E2%83%A3-phase-iv-ifay--cofay---comprehensive-personification-of-software)
+    - [Phase 5：Fays Transforms The Labor Structure And Value Distribution Model](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#5%EF%B8%8F%E2%83%A3-phase-v-fays-transforms-the-labor-structure-and-value-distribution-model)
+
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
