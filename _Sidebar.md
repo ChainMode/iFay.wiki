@@ -70,10 +70,14 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
 
 
 - #### Developer Guide
-  - Enable iFay to possess applications
-  - Enable hardware devices to be possessed by iFay
-  - Develop and build iFay Entities
-  - Provide cloud-based FayGer runtime environments
+  - Fay Ecosystem Developer
+  - Application Developer
+    - Enable iFay to possess applications
+    - Enable hardware devices to be possessed by iFay
+    - Provide cloud-based FayGer runtime environments
+  - Service Provider Developers
+    - Develop and build iFay Entities
+  
 
 - [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
     - [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
