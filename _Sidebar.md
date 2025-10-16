@@ -42,6 +42,14 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - Ego Layer
     - [Ego Mini Model](https://github.com/ChainModePilot/Ego/wiki)
 
+- #### Protocols
+  - [Faying Protocol](https://github.com/ChainModePilot/Faying-Protocol/wiki)
+  - [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)
+  - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)
+  - [Control Authority Protocol](https://github.com/ChainModePilot/Control-Authority-Protocol/wiki)
+  - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
+  - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
+
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
     - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
