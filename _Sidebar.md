@@ -51,8 +51,7 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - [Data Tunnel Protocol](https://github.com/ChainModePilot/Data-Tunnel-Protocol/wiki)
   - [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki)
 
-- #### FayGer(Virtual Runtime 
-Environment)
+- #### FayGer(Virtual Runtime Environment)
   - Cross-language build tool
   - Cross-platform runtime container
 
