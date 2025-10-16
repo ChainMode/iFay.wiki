@@ -56,20 +56,26 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
   - Cross-platform runtime container
 
 
-- #### [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
-    - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
-    - [Supplementing iFay with External Capabilities](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#supplementing-ifay-with-external-capabilities)
-    - [Human-iFay Interaction Methods](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#human-ifay-interaction-methods)
-        - [How to Activate iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#how-to-activate-ifay)
-        - [iFay's Autonomous Consciousness](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#ifays-autonomous-consciousness)
-        - [How to Close iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#how-to-close-ifay)
-    - [iFay's Social Functions](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#ifays-social-functions)
-    - [Security](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#security)
-    - [Shaping the AI Industrial Ecosystem](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#shaping-the-ai-industrial-ecosystem)
+- #### [iFay Application](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+  - Obtain your own iFay
+  - Faying: Connect with iFay
+  - Interact with iFay
+  - Use iFay to operate UI
+    - Configure iFay’s attention
+    - Teach iFay interface operations using natural language
+    - Let iFay act autonomously
+  - Take over client
+    - Control hardware devices
+    - Control software
+
+
+- #### [开发者指引](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
+
 - [Human to iFay](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay)
     - [Host Character](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-character)
     - [Host Data](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-data)
     - [Host Authority](https://github.com/ChainModePilot/iFay/wiki/Human-to-iFay#host-authority)
+
 - [iFay Profile](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile)
     - [iFay Identity](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ifay-identity)
     - [Ego Model](https://github.com/ChainModePilot/iFay/wiki/iFay-Profile#ego-model)
