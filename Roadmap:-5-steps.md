@@ -4,6 +4,8 @@ We are still in the “human-operated era” — where both hardware and softwar
 
 Currently, the relationship between humans, devices, and service providers looks exactly like the diagram above.
 
+<br>
+
 ---
 
 ## 1️⃣ Phase I ：Simulate Human Operations
@@ -82,6 +84,8 @@ It should be noted that embedding the Ego Model does not prevent iFay from lever
 1. _**Offline device control**_: In scenarios where terminal devices are not connected to the internet, the embedded mini model enables local, near-field device control.
 2. _**Personality stability**_: It prevents sudden personality shifts in iFay caused by large model updates or deliberate tampering, ensuring the Ego remains consistent.
 
+<br>
+
 ---
 
 ## 2️⃣ Phase II ：Direct Takeover Client
@@ -115,17 +119,23 @@ In the diagram below, the blue sections correspond to these two protocols, targe
 
 Compared to [Phase I](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations), iFay has added five new internal modules, starting with:
 
+<br>
+
 ### Sense → Sensor
 The Sensor must be implemented on top of the Authority Protocol and Data Tunnel Protocol. It serves as the bridge to terminal device sensors, receiving data streams from the external environment — which is why we call it iFay’s nervous system.
 
 Crucially, iFay doesn’t need to process all incoming data at all times. The Sensor can dynamically adjust its sensitivity to better match the surrounding context.
 
-Think of the Sensor as a sensitivity regulator. The actual interface to the outside world is managed by Device Driver and Personal Data Heap.
+Think of the Sensor as a sensitivity regulator. The actual interface to the outside world is managed by Device Driver Hub and Personal Data Heap.
+
+<br>
 
 ### Skill → Device Driver Hub
 To clarify, this is not a single device driver nor a collection of drivers.
 
 It functions as a driver hub layer, ensuring that as new device drivers are continuously integrated, iFay’s internal architecture remains stable and does not require modification with each update.
+
+<br>
 
 ### Skill → Registered Skill
 Registration is a prerequisite for any iFay Action.
@@ -134,27 +144,40 @@ When a Skill is registered with iFay, it means iFay can invoke it at any time. R
 
 Another key benefit is offline resilience: when iFay is offline, it can cache pending Actions and execute them asynchronously once the connection is restored.
 
+<br>
+
 ### Thought → Personal Data Heap
 This component is responsible for managing all of iFay’s private data in a unified way. It supports multiple storage formats and locations — for example, part of the data may reside in iFay’s runtime memory, part in Google Drive, and part in a dedicated vector database.
 
 From iFay’s internal perspective, it only needs to read from and write to the Heap, regardless of where or how the data is physically stored.
 
+<br>
 
 ### Action → Invoke Skill
 This is iFay’s primary Action — essentially, you can think of it as a call or invocation behavior.
 
-
+<br>
 
 ---
 
 ## 3️⃣ Phase III ：iFay Serves As The Interface With Virtual World
 
+With iFay taking over, the client–server (C/S) architecture evolves into a client–Fay–server (C/F/S) model.
+Users no longer need to operate the client manually to access backend services — instead, iFay can directly capture and utilize open services over the Internet.
+
 ![Thinking of Phase III](https://github.com/user-attachments/assets/44c49848-489d-4145-b4eb-47ed15d7c426)
 
+To achieve this goal, the services and interfaces that were previously exposed only to clients should be made accessible to the entire network through a standardized Remote Protocol. 
+
+This Remote Protocol is exactly the [Skill Sharing Protocol](https://github.com/ChainModePilot/Skill-Sharing-Protocol/wiki) shown in the diagram below.
 
 ![Phase III: iFay Serves As The Interface With Virtual World](https://github.com/user-attachments/assets/97818b75-5cb2-457f-8ce9-9cb74c8dcb94)
 
+As shown in the diagram, iFay takes control of both the client side (edge devices) and the server side (or cloud services). 
 
+The host only needs to communicate with their own iFay, which then invokes the required services based on the host’s intent.
+
+Since the interface through which the host views information is composed and rendered by iFay, it effectively plays the role of a browser.
 
 
 
