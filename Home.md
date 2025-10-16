@@ -77,13 +77,13 @@ iFay itself is composed of 6 core components, structured into 4 layers (as shown
 
 <br>
 
-## Social Layer
+## 🤝 Social Layer
 It’s called the Social Layer because it governs iFay’s relationships with humans, devices, resources, and assets.
 
 This layer defines what iFay is authorized to do.
 In the early stages of the project ( see [Roadmap Phase 1](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations) ), its implementation focused solely on credential management.
 
-## Interaction Layer
+## 🖱 Interaction Layer
 This layer serves as iFay’s interface with the external world.
 
 Much like the human body, it allows iFay to act on and perceive its environment.
@@ -105,7 +105,7 @@ You can think of this layer as iFay’s motor system — its hands, feet, mouth,
 
 
 
-## Cognition Layer
+## 🧠 Cognition Layer
 
 ### Thought
 
@@ -113,7 +113,7 @@ You can think of this layer as iFay’s motor system — its hands, feet, mouth,
 ### Skill
 
 
-## Ego Layer
+## 🧬 Ego Layer
 
 
 ---
