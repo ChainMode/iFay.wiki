@@ -83,6 +83,8 @@ It’s called the Social Layer because it governs iFay’s relationships with hu
 This layer defines what iFay is authorized to do.
 In the early stages of the project ( see [Roadmap Phase 1](https://github.com/ChainModePilot/iFay/wiki#1%EF%B8%8F%E2%83%A3-phase-i-simulate-human-operations) ), its implementation focused solely on credential management.
 
+<br>
+
 ## 🖱 Interaction Layer
 This layer serves as iFay’s interface with the external world.
 
@@ -103,7 +105,7 @@ You can think of this layer as iFay’s motor system — its hands, feet, mouth,
 - _**Invoke Skill**_: Directly triggers a specific skill or executes a task, similar to a function call or API invocation.
 - _**Self-driven Behavior**_: Represents instrument-free actions, like running or push-ups — analogous to scheduled tasks or time-triggered operations in system design.
 
-
+<br>
 
 ## 🧠 Cognition Layer
 This layer defines what iFay understands, remembers, knows, and is capable of doing.
@@ -119,6 +121,8 @@ This represents capabilities, expertise, and permissions.
 Important distinction:
 - Skill = what iFay can do
 - Action = iFay actually doing it
+
+<br>
 
 ## 🧬 Ego Layer
 This layer is responsible for shaping iFay’s personality.
