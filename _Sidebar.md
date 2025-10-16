@@ -20,13 +20,25 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
 - #### iFay Entity
 
   - Social Layer
-    - Credentials Management
+    - [Credentials Management](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management)
   - Interaction Layer
     - Sense Organ
+      - First-person Tracer
+      - Sensor
+      - Self-awareness
     - Action Organ
+      - Simulated Operation
+      - Invoke Skill
+      - Self-driven Behavior 
   - Cognition Layer
-    - Thought Organ
-    - Skill Organ
+    - Thought Region
+      - Personal Data Heap
+      - External Knowledge
+      - Aligned Consciousness
+    - Skill Region
+      - Device Driver Hub
+      - Registered Skill
+      - Internal Skill
   - Ego Layer
     - Ego Mini Model
 
