@@ -23,24 +23,24 @@ iFay (Individual Fay) is an AI avatar that integrates the user's human personali
     - [Credentials Management](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management)
   - Interaction Layer
     - Sense Organ
-      - First-person Tracer
-      - Sensor
-      - Self-awareness
+      - [First-person Tracer](https://github.com/ChainModePilot/iFay/wiki/First%E2%80%90person-Tracer)
+      - [Sensor](https://github.com/ChainModePilot/iFay/wiki/Sensor)
+      - [Self-awareness](https://github.com/ChainModePilot/iFay/wiki/Self%E2%80%90awareness)
     - Action Organ
-      - Simulated Operation
-      - Invoke Skill
-      - Self-driven Behavior 
+      - [Simulated Operation](https://github.com/ChainModePilot/iFay/wiki/Simulated-Operation)
+      - [Invoke Skill](https://github.com/ChainModePilot/iFay/wiki/Invoke-Skill)
+      - [Self-driven Behavior](https://github.com/ChainModePilot/iFay/wiki/Self%E2%80%90driven-Behavior)
   - Cognition Layer
     - Thought Region
-      - Personal Data Heap
-      - External Knowledge
-      - Aligned Consciousness
+      - [Personal Data Heap](https://github.com/ChainModePilot/iFay/wiki/Personal-Data-Heap)
+      - [External Knowledge](https://github.com/ChainModePilot/iFay/wiki/External-Knowledge)
+      - [Aligned Consciousness](https://github.com/ChainModePilot/iFay/wiki/Aligned-Consciousness)
     - Skill Region
-      - Device Driver Hub
-      - Registered Skill
-      - Internal Skill
+      - [Device Driver Hub](https://github.com/ChainModePilot/iFay/wiki/Device-Driver-Hub)
+      - [Registered Skill](https://github.com/ChainModePilot/iFay/wiki/Registered-Skill)
+      - [Internal Skill](https://github.com/ChainModePilot/iFay/wiki/Internal-Skill)
   - Ego Layer
-    - Ego Mini Model
+    - [Ego Mini Model](https://github.com/ChainModePilot/Ego/wiki)
 
 - [iFay Application Scenarios](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios)
     - [Injecting Ontological Characteristics Into iFay](https://github.com/ChainModePilot/iFay/wiki/iFay-Application-Scenarios#injecting-ontological-characteristics-into-ifay)
