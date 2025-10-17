@@ -193,6 +193,8 @@ Knowledge and information acquired through this Skill are managed together with 
 
 ## 4️⃣ Phase IV ：iFay + coFay - Comprehensive Personification of Software
 
+在这个阶段 Fays' 生态
+
 ![Thinking of Phase IV](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
 
 ![Phase IV: iFay + coFay - Comprehensive Personification of Software](https://github.com/user-attachments/assets/8bdf24c3-e5dc-4d91-8e9b-ba4807e1fb88)
