@@ -268,6 +268,16 @@ From an economic perspective, 2 major shifts will emerge:
 - _**Minimal human involvement in the physical economy**_ — very few people will directly participate in traditional production activities.
 - _**A sharp increase in the unit value of human labor**_ — unless human work is highly valued, humans will completely withdraw from physical labor.
 
+When the majority of people are immersed in virtual work, traditional metrics of value — such as working hours, monetary income, or physical quantity of goods — become insufficient.
+Measuring social value therefore requires a consensus mechanism, similar to how auctions determine the value of art or stocks. Auctions are just one way to establish consensus.
+
+To maintain this consensus, a dedicated platform is needed. Currently, blockchain is a suitable choice, with years of accumulated experience.
+
+We quantify social merits in a unified unit(μ, Merit Uni) and issue corresponding digital tokens(MeriToken) on the blockchain, forming what we call the [Global Merit Chain](https://github.com/ChainModePilot/Global-Merit-Chain).
+
+In the future, the way to obtain MeriTokens will not rely on burning computing power to complete the technical work of the blockchain, but on creating social value.
+
+
 ![Thinking of Phase V](https://github.com/user-attachments/assets/d338e848-32c0-4f3d-9fb9-d5f5982263ab)
 
 
