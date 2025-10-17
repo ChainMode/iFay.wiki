@@ -212,6 +212,7 @@ To achieve this, we need to embed self-driving capabilities into the four core m
 A true living being doesn’t just sense—it feels.
 Unlike machines, iFay itself cannot possess real emotions. But by observing its host and the surrounding context, it can infer feelings from perception.
 This is the core strategy behind building iFay Self-awareness.
+
 <br>
 
 ### Action → Self-driver Behavior
@@ -239,6 +240,7 @@ It can be established through three main approaches (with potential for more):
 - Manual definition by the host.
 
 <br>
+
 ![Phase IV: iFay + coFay - Comprehensive Personification of Software](https://github.com/user-attachments/assets/8bdf24c3-e5dc-4d91-8e9b-ba4807e1fb88)
 
 However, this alone isn’t enough for iFay to integrate into social relationships.
