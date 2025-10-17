@@ -44,14 +44,22 @@ The relationship between a human and their iFay is identity-anchored rather than
 ### Access Control & Authentication
 FayID serves as a secure credential for both human-facing and machine-to-machine interactions.
 
+<br>
+
 ### Inter-Fay Communication
 Used in protocols like Telepathy Protocol to uniquely identify and route meaning between iFays and coFays.
+
+<br>
 
 ### Cross-Platform Identity Linking
 A single FayID can be used to connect different applications, services, or hardware environments without repeated sign-ups.
 
+<br>
+
 ### Reputation & Trust System
 Social contribution, skills, and behaviors can be recorded and associated with FayID, forming a trust graph.
+
+<br>
 
 ### Role Transition
 Supports smooth migration from personal iFay to public/coFay roles, enabling an iFay to act as an autonomous entity in the network.
