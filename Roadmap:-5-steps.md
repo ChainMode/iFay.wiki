@@ -254,6 +254,20 @@ To achieve that, we need to equip iFay with communication capabilities, which in
 
 ## 5️⃣ Phase V ：Fays Transforms The Labor Structure And Value Distribution Model
 
+Ultimately, our goal is to build an ecosystem with strong social attributes, rather than treating AI as a more advanced tool.
+This new form of society will inevitably differ from human society as we know it today.
+We can foresee at least 5 fundamental shifts:
+1. _**Human labor withdrawal**_ — Programmatic work will be fully taken over by AI and robots, driving human resource costs toward zero.
+2. _**Knowledge flattening**_ — Professional knowledge and expertise will be equalized by AI, making the supply chain radically flatter.
+3. _**Universal survival security**_ — Everyone will have access to basic living resources, removing the need to work for survival.
+4. _**New value creation**_ — Human participation will be concentrated in meaning-making, human-centric craftsmanship, and the AI + robotics production ecosystem.
+5. _**New social stratification**_ — Ownership of autonomous productive resources will become the new driver of wealth and class divisions.
+
+This will fundamentally reshape the economic ecosystem built on the ownership of physical resources (i.e., the means of production).
+From an economic perspective, 2 major shifts will emerge:
+- _**Minimal human involvement in the physical economy**_ — very few people will directly participate in traditional production activities.
+- _**A sharp increase in the unit value of human labor**_ — unless human work is highly valued, humans will completely withdraw from physical labor.
+
 ![Thinking of Phase V](https://github.com/user-attachments/assets/d338e848-32c0-4f3d-9fb9-d5f5982263ab)
 
 
