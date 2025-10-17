@@ -2,13 +2,13 @@ Here, "Credential" is a generalized concept. For a natural person user, most of 
 
 ![Credential Management](https://github.com/user-attachments/assets/438c8285-8499-449c-aaae-fbc88daf8460)
 
-- Identity（FayID）
-- Account / Password
-- Certificate
-- Authorization
-- Access Token
-- Smart Contract
-- Digital tokens ([MeriTokens](https://github.com/ChainModePilot/Global-Merit-Chain/wiki))
+- [Identity (FayID)](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#identityfayid)
+- [Account / Password](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#account--password)
+- [Certificate](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#certificate)
+- [Authorization](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#authorization)
+- [Access Token](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#access-token)
+- [Smart Contract](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#smart-contract)
+- [Digital tokens ([MeriTokens)](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#digital-tokens-meritokens)
 
 <br>
 
