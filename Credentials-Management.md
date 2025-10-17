@@ -8,7 +8,7 @@ Here, "Credential" is a generalized concept. For a natural person user, most of 
 - [Authorization](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#authorization)
 - [Access Token](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#access-token)
 - [Smart Contract](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#smart-contract)
-- [Digital tokens ([MeriTokens) ](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#digital-tokens-meritokens)
+- [Digital tokens (MeriTokens)](https://github.com/ChainModePilot/iFay/wiki/Credentials-Management#digital-tokens-meritokens)
 
 <br>
 
