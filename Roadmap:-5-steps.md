@@ -193,7 +193,12 @@ Knowledge and information acquired through this Skill are managed together with 
 
 ## 4️⃣ Phase IV ：iFay + coFay - Comprehensive Personification of Software
 
-在这个阶段 Fays' 生态
+At this stage, the embodiment of Fays is essentially complete.
+However, they still lack the ability to act autonomously like real members of society.
+To enable iFay to operate independently and effectively, 2 key conditions must be met:
+- Internal: iFay must develop self-driven dynamics — a continuous Action → Feedback → Re-action loop.
+- External: iFay and coFay must be widely adopted and capable of communicating in a shared language.
+With this foundation, an iFay can collaborate with humans, other iFays, or its dedicated coFay to autonomously execute predefined tasks.
 
 ![Thinking of Phase IV](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
 
