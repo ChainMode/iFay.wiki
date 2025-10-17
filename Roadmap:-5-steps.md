@@ -239,11 +239,6 @@ It can be established through three main approaches (with potential for more):
 <br>
 ![Phase IV: iFay + coFay - Comprehensive Personification of Software](https://github.com/user-attachments/assets/8bdf24c3-e5dc-4d91-8e9b-ba4807e1fb88)
 
-但这不足以让 iFay 融入社会关系，所以需要给 iFay 赋予沟通能力，这里涉及两个协议：
-
-- [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)：目的是一种 Fay（包括 iFay 和 coFay） 友好的意义描述方式，它将抹除UI的转换环节，直接将意义和意图传达给其他的 iFay 和 coFay。它肯定不是由各种结构化词汇组成的文本。更有可能是一种由约定的 token 组成的向量。
-- [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)：目的是为了用一种人类 UI 友好的方式描述意义，遵循协议客户端可以用一种 模块化多模态消息 重建人类易读的信息展示形态。
-
 However, this alone isn’t enough for iFay to integrate into social relationships.
 To achieve that, we need to equip iFay with communication capabilities, which involve two core protocols:
 - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki) — A Fay-friendly semantic communication protocol that removes the UI translation layer, allowing meaning and intent to be transmitted directly between iFay and coFay. Instead of structured text, it uses agreed-upon tokens encoded as vectors.
