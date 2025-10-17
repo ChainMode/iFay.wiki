@@ -20,7 +20,7 @@ For example: When we need to verify the authenticity of personal information pro
 
 
 
-# Identity（FayID）
+# Identity（FayID - an independent open-source project）
 
 FayID is the unique and persistent identifier assigned to each iFay and coFay.
 It is designed to be globally unique, human-recognizable, and machine-readable, enabling smooth identity migration when an iFay evolves from a personal assistant to an autonomous social actor.
