@@ -202,9 +202,52 @@ With this foundation, an iFay can collaborate with humans, other iFays, or its d
 
 ![Thinking of Phase IV](https://github.com/user-attachments/assets/ed990727-eda1-4330-88a4-40843fa8e616)
 
+To achieve this, we need to embed self-driving capabilities into the four core modules — Sense, Action, Skill, and Thought.
+
+<br>
+
+### Sense → Self-awareness
+A true living being doesn’t just sense—it feels.
+Unlike machines, iFay itself cannot possess real emotions. But by observing its host and the surrounding context, it can infer feelings from perception.
+This is the core strategy behind building iFay Self-awareness.
+<br>
+
+### Action → Self-driver Behavior
+Since iFay needs to handle tasks autonomously, it must have its own behavior-triggering mechanism.
+These triggers can originate from:
+- Scheduled tasks
+- Self-awareness inferences
+- Persistent Skills, including both Registered and Internal Skills.
+
+<br>
+
+### Skill → Internal Skill
+We introduce an Internal Skill module for three main purposes:
+- To establish habits aligned with the host’s personality, including potential restrictions or governance over external Skills.
+- To provide an introspection mechanism that ensures external knowledge never conflicts with the host’s intent.
+- To embed fixed, host-specific capabilities such as professional expertise.
+
+<br>
+
+### Thought → Aligned Consciousness
+In essence, this represents a complete description of the host’s personal profile.
+It can be established through three main approaches (with potential for more):
+- Mining data from the Personal Data Heap.
+- Real-time adjustment through Self-awareness.
+- Manual definition by the host.
+
+<br>
 ![Phase IV: iFay + coFay - Comprehensive Personification of Software](https://github.com/user-attachments/assets/8bdf24c3-e5dc-4d91-8e9b-ba4807e1fb88)
 
+但这不足以让 iFay 融入社会关系，所以需要给 iFay 赋予沟通能力，这里涉及两个协议：
 
+- [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki)：目的是一种 Fay（包括 iFay 和 coFay） 友好的意义描述方式，它将抹除UI的转换环节，直接将意义和意图传达给其他的 iFay 和 coFay。它肯定不是由各种结构化词汇组成的文本。更有可能是一种由约定的 token 组成的向量。
+- [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki)：目的是为了用一种人类 UI 友好的方式描述意义，遵循协议客户端可以用一种 模块化多模态消息 重建人类易读的信息展示形态。
+
+However, this alone isn’t enough for iFay to integrate into social relationships.
+To achieve that, we need to equip iFay with communication capabilities, which involve two core protocols:
+- [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki) — A Fay-friendly semantic communication protocol that removes the UI translation layer, allowing meaning and intent to be transmitted directly between iFay and coFay. Instead of structured text, it uses agreed-upon tokens encoded as vectors.
+- [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki) — A human-UI-friendly protocol that modularizes and multimodalizes semantic content, enabling client interfaces to reconstruct easily readable, user-friendly message presentations.
 
 
 ---
