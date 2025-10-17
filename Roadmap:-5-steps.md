@@ -182,6 +182,8 @@ Since the interface through which the host views information is composed and ren
 Since the core motivation for introducing iFay is to make it an intelligent extension beyond the host, its enhanced capabilities are achieved through Registered Skills.
 In the realm of Thought, we introduce the following module:
 
+<br>
+
 ### Thought → External Knowledge
 
 From an implementation perspective, we treat external knowledge bases and models as a type of Skill, enabling iFay to access external intelligence as if it were consulting a knowledge hub or an expert advisor.
