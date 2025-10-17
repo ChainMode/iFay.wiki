@@ -244,6 +244,7 @@ To achieve that, we need to equip iFay with communication capabilities, which in
 - [Telepathy Protocol](https://github.com/ChainModePilot/Telepathy-Protocol/wiki) — A Fay-friendly semantic communication protocol that removes the UI translation layer, allowing meaning and intent to be transmitted directly between iFay and coFay. Instead of structured text, it uses agreed-upon tokens encoded as vectors.
 - [Interactive Conversation Protocol](https://github.com/ChainModePilot/Interactive-Conversation-Protocol/wiki) — A human-UI-friendly protocol that modularizes and multimodalizes semantic content, enabling client interfaces to reconstruct easily readable, user-friendly message presentations.
 
+<br>
 
 ---
 
