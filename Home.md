@@ -89,7 +89,7 @@ iFay itself is composed of 6 core components, structured into 4 layers (as shown
 It’s called the Social Layer because it governs iFay’s relationships with humans, devices, resources, and assets.
 
 This layer defines what iFay is authorized to do.
-In the early stages of the project ( see [Roadmap Phase 1](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps) ), its implementation focused solely on credential management.
+In the early stages of the project ( see [Roadmap Phase 1](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps) ), its implementation focused solely on [credential management](https://github.com/ChainModePilot/iFay/wiki/Roadmap:-5-steps#2-credential-management).
 
 <br>
 
