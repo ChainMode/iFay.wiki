@@ -30,7 +30,7 @@ Any terminal device or software can serve as a Fay runtime environment. Over tim
 
 To enable seamless Fay-to-Fay communication, we need a universal, high-capacity, and developer-friendly encoding scheme—one that can scale with massive identity growth while remaining efficient and easy to use.
 
-Therefore, we’ve launched [FayID as an independent open-source project](https://github.com/ChainModePilot/FayID), aiming to develop a universal identity recognition system.
+!!Therefore, we’ve launched [FayID as an independent open-source project](https://github.com/ChainModePilot/FayID), aiming to develop a universal identity recognition system.
 For more details, please refer to the [FayID documentation](https://github.com/ChainModePilot/FayID/wiki).
 
 
