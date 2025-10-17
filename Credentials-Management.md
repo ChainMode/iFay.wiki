@@ -26,7 +26,7 @@ FayID is the unique and persistent identifier assigned to each iFay and coFay.
 It is designed to be globally unique, human-recognizable, and machine-readable, enabling smooth identity migration when an iFay evolves from a personal assistant to an autonomous social actor.
 
 Since each iFay is tied to at least one human, the total number of Fays will inevitably exceed the global human population by multiple orders of magnitude.
-Any terminal device or software can serve as a Fay runtime environment. Over time, every independent device may be “inhabited” by a Fay (iFay or coFay), making the total number of Fays far greater than the number of devices themselves.
+Any terminal device or software can serve as a Fay runtime environment. Over time, every independent device may be “ possessed” by a Fay (iFay or coFay), making the total number of Fays far greater than the number of devices themselves.
 
 To enable seamless Fay-to-Fay communication, we need a universal, high-capacity, and developer-friendly encoding scheme—one that can scale with massive identity growth while remaining efficient and easy to use.
 
