@@ -21,6 +21,40 @@ For example: When we need to verify the authenticity of personal information pro
 
 
 # Identity（FayID）
+## Definition & Rules of FayID)
+FayID is the unique and persistent identifier assigned to each iFay and coFay.
+It is designed to be globally unique, human-recognizable, and machine-readable, enabling smooth identity migration when an iFay evolves from a personal assistant to an autonomous social actor.
+
+Key principles:
+- Uniqueness: One ID per iFay/coFay.
+- Persistence: Once generated, FayID remains constant.
+- Traceability: Supports lifecycle tracking and auditing.
+- Interoperability: Usable across platforms, services, and devices.
+
+
+## Relationship Between Human and iFay
+The relationship between a human and their iFay is identity-anchored rather than account-bound.
+- iFay is an extension of the human identity.
+- All actions initiated by iFay are attributed to the corresponding human unless explicitly delegated.
+- A human can own multiple iFays representing different roles, contexts, or functions.
+- iFay can inherit and maintain identity states to ensure continuity across time and space.
+
+
+## FayID Usage Scenarios
+### Access Control & Authentication
+FayID serves as a secure credential for both human-facing and machine-to-machine interactions.
+
+### Inter-Fay Communication
+Used in protocols like Telepathy Protocol to uniquely identify and route meaning between iFays and coFays.
+
+### Cross-Platform Identity Linking
+A single FayID can be used to connect different applications, services, or hardware environments without repeated sign-ups.
+
+### Reputation & Trust System
+Social contribution, skills, and behaviors can be recorded and associated with FayID, forming a trust graph.
+
+### Role Transition
+Supports smooth migration from personal iFay to public/coFay roles, enabling an iFay to act as an autonomous entity in the network.
 
 
 <br>
